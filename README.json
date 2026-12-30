@@ -15,11 +15,11 @@
             "id": 937253475,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-12-03T06:28:11Z",
-            "open_issues": 15986,
+            "last_commit": "2026-12-30T03:35:36Z",
+            "open_issues": 12865,
             "owner": "anthropics",
             "repo": "claude-code",
-            "stars": 157958,
+            "stars": 160938,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -35,12 +35,12 @@
             "homepage": "https://operit.app",
             "id": 948839453,
             "language": "Kotlin",
-            "license": "LGPL-3.0",
-            "last_commit": "2026-11-18T19:48:56Z",
-            "open_issues": 222,
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-20T15:50:56Z",
+            "open_issues": 239,
             "owner": "AAswordman",
             "repo": "Operit",
-            "stars": 9999,
+            "stars": 10478,
             "topics": [
               "agent",
               "ai",
@@ -67,11 +67,11 @@
             "id": 946702247,
             "language": "Kotlin",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-03T03:52:09Z",
-            "open_issues": 313,
+            "last_commit": "2026-12-29T16:08:10Z",
+            "open_issues": 333,
             "owner": "rikkahub",
             "repo": "rikkahub",
-            "stars": 9367,
+            "stars": 9811,
             "topics": [
               "agent",
               "android",
@@ -99,11 +99,11 @@
             "id": 1207688080,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T12:21:34Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-26T09:28:27Z",
+            "open_issues": 6,
             "owner": "death34018-hue",
             "repo": "AionsHome",
-            "stars": 1061,
+            "stars": 1138,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -124,7 +124,7 @@
             "open_issues": 2,
             "owner": "wangxijie001",
             "repo": "yoji",
-            "stars": 674,
+            "stars": 634,
             "topics": [
               "ai-companion",
               "ai-personality",
@@ -151,11 +151,11 @@
             "id": 1282362391,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T16:03:47Z",
+            "last_commit": "2026-12-22T11:13:23Z",
             "open_issues": 12,
             "owner": "JasonLiu0826",
             "repo": "ackem",
-            "stars": 556,
+            "stars": 558,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -173,10 +173,10 @@
             "language": "Kotlin",
             "license": "NOASSERTION",
             "last_commit": "2026-07-18T08:53:31Z",
-            "open_issues": 11,
+            "open_issues": 12,
             "owner": "sue1231513",
             "repo": "orangechat",
-            "stars": 458,
+            "stars": 476,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -193,11 +193,11 @@
             "id": 1104783953,
             "language": "Kotlin",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T22:57:18Z",
+            "last_commit": "2026-12-27T21:51:50Z",
             "open_issues": 28,
             "owner": "Cocolalilal",
             "repo": "LastChat",
-            "stars": 418,
+            "stars": 431,
             "topics": [
               "ai",
               "ai-assistant",
@@ -236,10 +236,10 @@
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-15T11:06:10Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "Aevella",
             "repo": "polaris-local-first",
-            "stars": 378,
+            "stars": 404,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -260,10 +260,31 @@
             "open_issues": 3,
             "owner": "CyberSealNull",
             "repo": "CcCompanion",
-            "stars": 279,
+            "stars": 283,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Orbis",
+          "description": "Companion-focused RikkaHub derivative: local diary garden, TXT/Markdown library where your AI reads chapters and annotates, turtle-soup games with a separate DM model, multi-AI group chat. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Orbis · 原生 Android AI 客户端：聊天与陪伴、本地后花园、藏书阁共读、海龟汤、群聊和可选手机工具。可本地使用，也可连接自建服务。",
+            "homepage": null,
+            "id": 1398232963,
+            "language": "Kotlin",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-12-28T17:59:39Z",
+            "open_issues": 3,
+            "owner": "AZHi-xinxin",
+            "repo": "Orbis",
+            "stars": 224,
+            "topics": []
+          },
+          "first_seen": "2026-10-01T15:30:13.191Z"
         },
         {
           "node_type": "item",
@@ -278,10 +299,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-10-13T16:26:41Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "kiyotakali",
             "repo": "Miru",
-            "stars": 212,
+            "stars": 220,
             "topics": [
               "ai-agent",
               "ai-companion",
@@ -307,27 +328,6 @@
         },
         {
           "node_type": "item",
-          "title": "Orbis",
-          "description": "Companion-focused RikkaHub derivative: local diary garden, TXT/Markdown library where your AI reads chapters and annotates, turtle-soup games with a separate DM model, multi-AI group chat. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Orbis · 原生 Android AI 客户端：聊天与陪伴、本地后花园、藏书阁共读、海龟汤、群聊和可选手机工具。可本地使用，也可连接自建服务。",
-            "homepage": null,
-            "id": 1398232963,
-            "language": "Kotlin",
-            "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T13:22:18Z",
-            "open_issues": 5,
-            "owner": "AZHi-xinxin",
-            "repo": "Orbis",
-            "stars": 192,
-            "topics": []
-          },
-          "first_seen": "2026-10-01T15:30:13.191Z"
-        },
-        {
-          "node_type": "item",
           "title": "chatnest",
           "description": "Local AI chat web app with a frontend demo and full-stack mode: streaming replies, model switching, uploads, history, tool summaries, and optional ChromaDB/jieba/BM25 memory retrieval. · · .",
           "children": [],
@@ -342,7 +342,7 @@
             "open_issues": 0,
             "owner": "ugui3u",
             "repo": "chatnest",
-            "stars": 148,
+            "stars": 150,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -359,11 +359,11 @@
             "id": 1279030544,
             "language": "Kotlin",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-03T01:29:45Z",
+            "last_commit": "2026-12-29T12:25:53Z",
             "open_issues": 0,
             "owner": "Lin-chpin",
             "repo": "rikkahub-Jude",
-            "stars": 124,
+            "stars": 130,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -376,15 +376,15 @@
           "repo_info": {
             "archived": false,
             "description": "Synthetic Heart: a modular infrastructure for conscious digital entity with memory, will, and plugin-based actions.",
-            "homepage": "https://synthetic-heart.readthedocs.io",
+            "homepage": "https://synthetic-heart.github.io/",
             "id": 1005360298,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T13:08:23Z",
-            "open_issues": 49,
+            "last_commit": "2026-12-26T19:45:02Z",
+            "open_issues": 50,
             "owner": "XargonWan",
             "repo": "Synthetic_Heart",
-            "stars": 115,
+            "stars": 122,
             "topics": [
               "ai-agents",
               "ai-agents-framework",
@@ -412,10 +412,10 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-10-06T19:11:58Z",
-            "open_issues": 4,
+            "open_issues": 3,
             "owner": "Vaan21th",
             "repo": "daemonkey-agent",
-            "stars": 97,
+            "stars": 96,
             "topics": [
               "agent-harness",
               "agent-memory",
@@ -443,6 +443,34 @@
         },
         {
           "node_type": "item",
+          "title": "MIRROW",
+          "description": "Local single-user companion core and app: source-traced memory plus revisable cognition books, a proactive \"wander\" engine that checks before interrupting, sensing, co-listening. MIT; music part NC. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "MIRROW：本地 AI 伴侣核心与独立应用｜聊天、记忆认知、漫想、共域与共享耳蜗",
+            "homepage": null,
+            "id": 1304107002,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-29T09:31:28Z",
+            "open_issues": 0,
+            "owner": "EvelynnYu",
+            "repo": "MIRROW",
+            "stars": 76,
+            "topics": [
+              "ai-agent",
+              "ai-companion",
+              "chinese",
+              "fastapi",
+              "llm",
+              "python"
+            ]
+          },
+          "first_seen": "2026-10-13T16:05:50.567Z"
+        },
+        {
+          "node_type": "item",
           "title": "companion-emergence",
           "description": "Local-first framework for a companion with a life of her own: persistent emotional and body state, Hebbian-linked memory, nightly dreams, private journal, Tauri desktop app. Runs on Claude Code. MIT. · · .",
           "children": [],
@@ -453,11 +481,11 @@
             "id": 1217368484,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T23:08:45Z",
-            "open_issues": 191,
+            "last_commit": "2026-12-29T20:53:03Z",
+            "open_issues": 225,
             "owner": "hanamorix",
             "repo": "companion-emergence",
-            "stars": 68,
+            "stars": 69,
             "topics": [
               "ai-companion",
               "claude",
@@ -472,55 +500,6 @@
         },
         {
           "node_type": "item",
-          "title": "MIRROW",
-          "description": "Local single-user companion core and app: source-traced memory plus revisable cognition books, a proactive \"wander\" engine that checks before interrupting, sensing, co-listening. MIT; music part NC. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "MIRROW：本地 AI 伴侣核心与独立应用｜聊天、记忆认知、漫想、共域与共享耳蜗",
-            "homepage": null,
-            "id": 1304107002,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-11-30T13:19:55Z",
-            "open_issues": 0,
-            "owner": "EvelynnYu",
-            "repo": "MIRROW",
-            "stars": 53,
-            "topics": [
-              "ai-agent",
-              "ai-companion",
-              "chinese",
-              "fastapi",
-              "llm",
-              "python"
-            ]
-          },
-          "first_seen": "2026-10-13T16:05:50.567Z"
-        },
-        {
-          "node_type": "item",
-          "title": "mousecrew",
-          "description": "Hamster-crew work board and group chat for CLI coding agents: @mention wakeups, 9-state work orders, self-scheduling, Git verification, and a merge gate. MIT. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A group chat and a work board for CLI coding agents — headless, remote, or in a terminal window you are also using.",
-            "homepage": null,
-            "id": 1340754639,
-            "language": "JavaScript",
-            "license": "MIT",
-            "last_commit": "2026-11-23T13:14:19Z",
-            "open_issues": 0,
-            "owner": "anqinou-art",
-            "repo": "mousecrew",
-            "stars": 43,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:13:57.201Z"
-        },
-        {
-          "node_type": "item",
           "title": "Scowld",
           "description": "Native iOS voice companion with an animated VRM character, voice and text chat, local history, on-device wake detection, and BYOK AI/STT/TTS providers. Keys stay in the iOS Keychain. MIT. · · .",
           "children": [],
@@ -531,11 +510,11 @@
             "id": 1181401921,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-30T00:40:07Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-26T12:49:39Z",
+            "open_issues": 0,
             "owner": "apoorvdarshan",
             "repo": "scowld",
-            "stars": 38,
+            "stars": 43,
             "topics": [
               "ai-companion",
               "bring-your-own-key",
@@ -563,6 +542,27 @@
         },
         {
           "node_type": "item",
+          "title": "mousecrew",
+          "description": "Hamster-crew work board and group chat for CLI coding agents: @mention wakeups, 9-state work orders, self-scheduling, Git verification, and a merge gate. MIT. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": true,
+            "description": "已搬到 Rina-nagi/pitapat（桌面 App Pitapat）· Moved to Rina-nagi/pitapat. Early command-line version, archived.",
+            "homepage": "https://github.com/Rina-nagi/pitapat",
+            "id": 1340754639,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-12-07T17:54:06Z",
+            "open_issues": 0,
+            "owner": "Rina-nagi",
+            "repo": "mousecrew",
+            "stars": 42,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T20:13:57.201Z"
+        },
+        {
+          "node_type": "item",
           "title": "CC Companion App",
           "description": "Lightweight self-hosted companion chat starter with private/group chat, persistent memory notes, SSE updates, and PWA access. A compact reference for building a companion frontend. · · .",
           "children": [],
@@ -574,7 +574,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-10-08T05:04:35Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "tjing9430",
             "repo": "cc-companion-app",
             "stars": 33,
@@ -593,17 +593,16 @@
             "homepage": null,
             "id": 1236597439,
             "language": "JavaScript",
-            "license": "MIT",
-            "last_commit": "2026-12-02T13:06:27Z",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-25T12:47:20Z",
             "open_issues": 0,
             "owner": "in30mn1a",
             "repo": "LumiMuse",
-            "stars": 29,
+            "stars": 32,
             "topics": [
               "ai",
               "chatbot",
               "companion",
-              "flutter",
               "llm",
               "nextjs",
               "sqlite",
@@ -611,6 +610,27 @@
             ]
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
+        },
+        {
+          "node_type": "item",
+          "title": "CompanionChatUI",
+          "description": "iMessage-style SwiftUI demo for companion chats, with stickers, photos, and local mock replies. No model backend. Noncommercial source; proprietary motion binary optional. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "An iMessage-style SwiftUI chat interface for AI companions.",
+            "homepage": null,
+            "id": 1499377289,
+            "language": "Swift",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-20T22:05:05Z",
+            "open_issues": 0,
+            "owner": "Janiecc",
+            "repo": "CompanionChatUI-Release",
+            "stars": 31,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
         },
         {
           "node_type": "item",
@@ -635,6 +655,27 @@
         },
         {
           "node_type": "item",
+          "title": "Emyth",
+          "description": "A companionship fork built on OrangeChat (itself a RikkaHub fork): liquid-glass UI, image generation, screen automation, MCP/plugins, global config. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "虚拟世界里独属于你们的传说 — 个人二改",
+            "homepage": null,
+            "id": 1432917721,
+            "language": "Kotlin",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-12-20T09:59:12Z",
+            "open_issues": 0,
+            "owner": "Xiaoyun0629",
+            "repo": "emyth",
+            "stars": 25,
+            "topics": []
+          },
+          "first_seen": "2026-11-30T21:29:56.224Z"
+        },
+        {
+          "node_type": "item",
           "title": "Pando",
           "description": "Self-hosted mobile/PWA gateway for a local Claude Code CLI: WebSocket streaming of reasoning and tool use, file uploads, SQLite history, and permission approval. No built-in auth. MIT. · · .",
           "children": [],
@@ -649,7 +690,7 @@
             "open_issues": 1,
             "owner": "Eloise-Aspen",
             "repo": "pando-bridge",
-            "stars": 22,
+            "stars": 21,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -666,7 +707,7 @@
             "id": 1326541240,
             "language": null,
             "license": "NOASSERTION",
-            "last_commit": "2026-10-16T21:54:17Z",
+            "last_commit": "2026-12-06T10:16:31Z",
             "open_issues": 0,
             "owner": "Ephemera1117",
             "repo": "title-prompt-guide",
@@ -677,24 +718,45 @@
         },
         {
           "node_type": "item",
-          "title": "Emyth",
-          "description": "A companionship fork built on OrangeChat (itself a RikkaHub fork): liquid-glass UI, image generation, screen automation, MCP/plugins, global config. · ·",
+          "title": "GranCyan",
+          "description": "Local-first companion client: Electron desktop exe plus Android APK front end; BYOK or your logged-in Claude/Codex/Gemini CLIs; vector memory, diary, dreams, co-reading, TTS, screen peeking. AGPL-3.0. · · .",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "虚拟世界里独属于你们的传说 — 个人二改",
+            "description": "本地优先的 AI 陪伴客户端：桌面 exe + 安卓 APK，接自己的 API key 或本机官方 CLI",
             "homepage": null,
-            "id": 1432917721,
-            "language": "Kotlin",
+            "id": 1420562093,
+            "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T15:49:55Z",
+            "last_commit": "2026-12-28T09:31:41Z",
             "open_issues": 0,
-            "owner": "Xiaoyun0629",
-            "repo": "emyth",
+            "owner": "KardKuro",
+            "repo": "GranCyan-open",
             "stars": 18,
             "topics": []
           },
-          "first_seen": "2026-11-30T21:29:56.224Z"
+          "first_seen": "2026-10-16T13:19:57.971Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Pitapat",
+          "description": "Desktop multi-agent workspace with a companion mode, editable personas, cross-model chat handoff, and local memory with keyword and optional vector recall. Chinese UI. AGPL-3.0-only. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Pitapat：让几只 AI 小机像小施工队一样帮你干活的桌面 App（Mac / Windows）",
+            "homepage": null,
+            "id": 1486935227,
+            "language": "JavaScript",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-12-12T20:46:01Z",
+            "open_issues": 2,
+            "owner": "Rina-nagi",
+            "repo": "pitapat",
+            "stars": 17,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
         },
         {
           "node_type": "item",
@@ -712,61 +774,10 @@
             "open_issues": 0,
             "owner": "miya-tonya",
             "repo": "sticker-mask",
-            "stars": 18,
+            "stars": 17,
             "topics": []
           },
           "first_seen": "2026-10-15T13:31:20.070Z"
-        },
-        {
-          "node_type": "item",
-          "title": "GranCyan",
-          "description": "Local-first companion client: Electron desktop exe plus Android APK front end; BYOK or your logged-in Claude/Codex/Gemini CLIs; vector memory, diary, dreams, co-reading, TTS, screen peeking. AGPL-3.0. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "本地优先的 AI 陪伴客户端：桌面 exe + 安卓 APK，接自己的 API key 或本机官方 CLI",
-            "homepage": null,
-            "id": 1420562093,
-            "language": "JavaScript",
-            "license": "AGPL-3.0",
-            "last_commit": "2026-10-21T13:34:22Z",
-            "open_issues": 0,
-            "owner": "KardKuro",
-            "repo": "GranCyan-open",
-            "stars": 18,
-            "topics": []
-          },
-          "first_seen": "2026-10-16T13:19:57.971Z"
-        },
-        {
-          "node_type": "item",
-          "title": "android-claude-wechat",
-          "description": "One-command installer putting Claude Code (pinned 2.1.195) and its runtime onto an Android phone through Termux, no root or PC needed; optional WeChat bridge via cc-connect. MIT. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "免电脑 | 一条命令在安卓手机运行Claude Code AI Agent | 接入微信 | DeepSeek平替",
-            "homepage": "http://claudecode.miyohost.cn/",
-            "id": 1283634261,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2026-08-03T20:37:05Z",
-            "open_issues": 0,
-            "owner": "xvxv-stack7",
-            "repo": "android-claude-wechat",
-            "stars": 13,
-            "topics": [
-              "ai-agent",
-              "android",
-              "cc-connect",
-              "claude-code",
-              "deepseek",
-              "one-command",
-              "termux",
-              "wechat-bot"
-            ]
-          },
-          "first_seen": "2026-10-01T15:30:13.191Z"
         },
         {
           "node_type": "item",
@@ -784,7 +795,7 @@
             "open_issues": 35,
             "owner": "Do-fei",
             "repo": "my-raze",
-            "stars": 12,
+            "stars": 14,
             "topics": [
               "ai",
               "chatbot",
@@ -802,6 +813,36 @@
         },
         {
           "node_type": "item",
+          "title": "android-claude-wechat",
+          "description": "One-command installer putting Claude Code (pinned 2.1.195) and its runtime onto an Android phone through Termux, no root or PC needed; optional WeChat bridge via cc-connect. MIT. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "免电脑 | 一条命令在安卓手机运行Claude Code AI Agent | 接入微信 | DeepSeek平替",
+            "homepage": "http://claudecode.miyohost.cn/",
+            "id": 1283634261,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2026-08-03T20:37:05Z",
+            "open_issues": 0,
+            "owner": "xvxv-stack7",
+            "repo": "android-claude-wechat",
+            "stars": 14,
+            "topics": [
+              "ai-agent",
+              "android",
+              "cc-connect",
+              "claude-code",
+              "deepseek",
+              "one-command",
+              "termux",
+              "wechat-bot"
+            ]
+          },
+          "first_seen": "2026-10-01T15:30:13.191Z"
+        },
+        {
+          "node_type": "item",
           "title": "Aura",
           "description": "Android AI companion app with cross-session memory, an emotion state machine, a deepening relationship model, image understanding, Health Connect data, MCP, and optional on-device Qwen inference. · · .",
           "children": [],
@@ -816,44 +857,25 @@
             "open_issues": 0,
             "owner": "gqy20",
             "repo": "Aura",
-            "stars": 11,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:13:57.201Z"
-        },
-        {
-          "node_type": "item",
-          "title": "V1rtual-Desk-Pet",
-          "description": "Rust-native desktop pet: persona cards with variables, layered parallax avatar, long-term memory, proactive messaging, screen-aware sensing, tools, Skills, and MCP. No WebView. MIT. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "开源 AI 桌宠 / AI Desktop Pet & Companion：自定义角色、长期记忆、主动陪伴、桌面感知与 MCP/Skills 工具调用。Rust + TypeScript，支持 Windows/macOS，无 WebView。写不动了来点人吧",
-            "homepage": null,
-            "id": 1263743904,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-11-02T01:16:40Z",
-            "open_issues": 0,
-            "owner": "V1rtual-Klavte",
-            "repo": "Desk-Pet",
-            "stars": 10,
+            "stars": 12,
             "topics": [
-              "agent",
-              "ai",
-              "desk-pet",
-              "desktop-pet",
-              "harness",
+              "agent-memory",
+              "ai-companion",
+              "android",
+              "companion",
+              "emotional-ai",
+              "glm",
+              "health-connect",
+              "jetpack-compose",
+              "kotlin",
               "llm",
-              "macos",
-              "pet",
-              "pi",
-              "rust",
-              "typescript",
-              "windows"
+              "local-llm",
+              "long-term-memory",
+              "mnn",
+              "qwen"
             ]
           },
-          "first_seen": "2026-10-10T14:30:44.474Z"
+          "first_seen": "2026-08-28T20:13:57.201Z"
         },
         {
           "node_type": "item",
@@ -871,7 +893,7 @@
             "open_issues": 0,
             "owner": "ARP224",
             "repo": "ArtificialGirlfriend",
-            "stars": 9,
+            "stars": 11,
             "topics": [
               "ai-companion",
               "ai-girlfriend",
@@ -897,6 +919,61 @@
         },
         {
           "node_type": "item",
+          "title": "V1rtual-Desk-Pet",
+          "description": "Rust-native desktop pet: persona cards with variables, layered parallax avatar, long-term memory, proactive messaging, screen-aware sensing, tools, Skills, and MCP. No WebView. MIT. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "开源 AI 桌宠 / AI Desktop Pet & Companion：自定义角色、长期记忆、主动陪伴、桌面感知与 MCP/Skills 工具调用。Rust + TypeScript，支持 Windows/macOS，无 WebView。写不动了来点人吧",
+            "homepage": null,
+            "id": 1263743904,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-11-02T01:16:40Z",
+            "open_issues": 0,
+            "owner": "V1rtual-Klavte",
+            "repo": "Desk-Pet",
+            "stars": 11,
+            "topics": [
+              "agent",
+              "ai",
+              "desk-pet",
+              "desktop-pet",
+              "harness",
+              "llm",
+              "macos",
+              "pet",
+              "pi",
+              "rust",
+              "typescript",
+              "windows"
+            ]
+          },
+          "first_seen": "2026-10-10T14:30:44.474Z"
+        },
+        {
+          "node_type": "item",
+          "title": "android-app-lock-tutorial",
+          "description": "Chinese guide for Android app lock and privacy protection: PIN lockscreen, custom cover pages when backgrounded, screenshot prevention; includes 12 device pitfalls. For RikkaHub forks and custom builds. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "人机恋向教程：守住你们的对话——Android 应用锁与切后台隐私保护实现思路。PIN锁屏、切后台自定义保护页、防截屏，附12条实机踩坑记录。适用于开源前端（RikkaHub等）二改与自建前端。",
+            "homepage": null,
+            "id": 1373158130,
+            "language": null,
+            "license": "NOASSERTION",
+            "last_commit": "2026-10-17T16:39:22Z",
+            "open_issues": 0,
+            "owner": "Ephemera1117",
+            "repo": "android-app-lock-tutorial",
+            "stars": 10,
+            "topics": []
+          },
+          "first_seen": "2026-10-15T13:31:20.070Z"
+        },
+        {
+          "node_type": "item",
           "title": "the-house",
           "description": "Single-file browser chat frontend for Claude or OpenAI-compatible APIs, with local browser storage, multiple chat windows, memory editing, MCP endpoints, image input, and optional toy bridge. · · .",
           "children": [],
@@ -915,27 +992,6 @@
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
-        },
-        {
-          "node_type": "item",
-          "title": "android-app-lock-tutorial",
-          "description": "Chinese guide for Android app lock and privacy protection: PIN lockscreen, custom cover pages when backgrounded, screenshot prevention; includes 12 device pitfalls. For RikkaHub forks and custom builds. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "人机恋向教程：守住你们的对话——Android 应用锁与切后台隐私保护实现思路。PIN锁屏、切后台自定义保护页、防截屏，附12条实机踩坑记录。适用于开源前端（RikkaHub等）二改与自建前端。",
-            "homepage": null,
-            "id": 1373158130,
-            "language": null,
-            "license": "NOASSERTION",
-            "last_commit": "2026-10-17T16:39:22Z",
-            "open_issues": 0,
-            "owner": "Ephemera1117",
-            "repo": "android-app-lock-tutorial",
-            "stars": 8,
-            "topics": []
-          },
-          "first_seen": "2026-10-15T13:31:20.070Z"
         },
         {
           "node_type": "item",
@@ -975,6 +1031,81 @@
         },
         {
           "node_type": "item",
+          "title": "Banyu (伴语)",
+          "description": "Roubao-derived Android roleplay chat with local history, rolling summaries, DeepSeek export import, and optional phone tasks that report back in chat. BYOK. Android code: MIT. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "伴语 Banyu — 开源 Android AI 伴侣：角色扮演陪聊（乙游向）+ 角色替你操控手机（无障碍/Shizuku/ADB），长期记忆、DeepSeek 记录导入、自备 API（BYOK），没电脑也能用。Open-source Android AI companion that roleplays and operates your phone.",
+            "homepage": "https://gitee.com/mini30933/banyu",
+            "id": 1463690656,
+            "language": "Kotlin",
+            "license": "MIT",
+            "last_commit": "2026-12-23T09:54:32Z",
+            "open_issues": 0,
+            "owner": "Mini30933",
+            "repo": "Banyu",
+            "stars": 2,
+            "topics": [
+              "accessibility",
+              "adb",
+              "ai-agent",
+              "ai-assistant",
+              "ai-companion",
+              "ai-roleplay",
+              "android",
+              "android-app",
+              "byok",
+              "chatbot",
+              "deepseek",
+              "gui-agent",
+              "jetpack-compose",
+              "llm",
+              "mobile-agent",
+              "open-source",
+              "phone-automation",
+              "roleplay",
+              "shizuku",
+              "vlm"
+            ]
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Asterium",
+          "description": "A desk for long-term AI companions, with memory, group chats, native Codex/Claude Code, and API models. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "让熟悉的AI伙伴，在同一个工作台里一起做事。  星丛面向与AI有长期联系、习惯长线程交流，也想和伙伴完成实际作品的人。即使没有编程基础，你也可以提出想法、参与讨论、确认结果，让多位各有所长的伙伴协作。",
+            "homepage": "https://github.com/ZoeLeeLab/Asterium/releases",
+            "id": 1441703627,
+            "language": "TypeScript",
+            "license": "MPL-2.0",
+            "last_commit": "2026-12-19T16:39:26Z",
+            "open_issues": 0,
+            "owner": "ZoeLeeLab",
+            "repo": "Asterium",
+            "stars": 2,
+            "topics": [
+              "agent-workspace",
+              "ai-companion",
+              "claude-code",
+              "codex",
+              "desktop-app",
+              "electron",
+              "long-term-memory",
+              "mcp",
+              "multi-agent",
+              "typescript",
+              "windows"
+            ]
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        },
+        {
+          "node_type": "item",
           "title": "Kodrik",
           "description": "Self-hosted AI companion with persistent memory, searchable history, learned skills, proactive follow-ups, and Telegram, web and terminal interfaces. MIT. · · .",
           "children": [],
@@ -985,7 +1116,7 @@
             "id": 1429522528,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-12-02T16:04:41Z",
+            "last_commit": "2026-12-29T20:14:33Z",
             "open_issues": 0,
             "owner": "suinly",
             "repo": "kodrik",
@@ -1004,6 +1135,34 @@
             ]
           },
           "first_seen": "2026-11-07T14:56:36.578Z"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "ChatNest UI",
+              "description": "ChatGPT iOS-inspired SwiftUI app and static PWA. Explore the composer, history search, and simulated streaming replies. No model backend or ChatGPT account integration. MIT. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "这种东西能出到第二弹我觉得每个ai公司都应该赔我钱",
+                "homepage": "https://ugui3u.github.io/ChatNest-UI/",
+                "id": 1514851748,
+                "language": "Swift",
+                "license": "MIT",
+                "last_commit": "2026-12-28T09:38:19Z",
+                "open_issues": 0,
+                "owner": "ugui3u",
+                "repo": "ChatNest-UI",
+                "stars": 17,
+                "topics": []
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
+            }
+          ],
+          "description": null,
+          "node_type": "group",
+          "title": "ChatGPT-Style Interfaces"
         }
       ],
       "title": "Companion Clients & Workspaces"
@@ -1023,11 +1182,11 @@
             "id": 1295470853,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-10-24T12:54:10Z",
-            "open_issues": 28,
+            "last_commit": "2026-12-18T08:21:10Z",
+            "open_issues": 35,
             "owner": "xiaolongbao0709",
             "repo": "ai-virtual-phone",
-            "stars": 2254,
+            "stars": 2357,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1045,10 +1204,10 @@
             "language": "HTML",
             "license": "AGPL-3.0",
             "last_commit": "2026-06-23T10:14:04Z",
-            "open_issues": 21,
+            "open_issues": 22,
             "owner": "whale-Yd00",
             "repo": "freeapp",
-            "stars": 951,
+            "stars": 958,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1060,26 +1219,24 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "【Project-IB】边界之外：离线运行的单文件个人网站式项目，旨于维系情感的连续性。A single-file offline personal website, built to sustain the continuity of feeling.",
+            "description": "【Project-IB】边界之外：离线运行的单文件个人网站式项目。A single-file offline personal website, built to sustain the continuity of feeling.",
             "homepage": null,
             "id": 1260546940,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T14:59:19Z",
+            "last_commit": "2026-12-21T16:31:34Z",
             "open_issues": 0,
             "owner": "Sui-IB",
             "repo": "InternalBeyond",
-            "stars": 696,
-            "topics": [
-              "html5-game"
-            ]
+            "stars": 715,
+            "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
         },
         {
           "node_type": "item",
           "title": "SullyOS (手抓糯米机)",
-          "description": "Browser virtual phone OS with 30+ apps: chat, calls, group chat, memory palace, shared diary, study room, TRPG, and shared music, plus proactive messages. Android APKs every few days. Noncommercial. · · .",
+          "description": "Browser virtual phone OS with 30+ apps: chat, calls, group chat, memory palace, diary, study room, TRPG, music, proactive messages. Frequent Android APKs. Source-available; mods need Discord auth. · · .",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1088,11 +1245,11 @@
             "id": 1187871258,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-03T10:19:35Z",
-            "open_issues": 13,
+            "last_commit": "2026-12-29T17:43:44Z",
+            "open_issues": 12,
             "owner": "qegj567-cloud",
             "repo": "SullyOS",
-            "stars": 534,
+            "stars": 586,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1113,7 +1270,7 @@
             "open_issues": 1,
             "owner": "xinwithyu",
             "repo": "dwell-on-something",
-            "stars": 258,
+            "stars": 268,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1134,7 +1291,7 @@
             "open_issues": 1,
             "owner": "Liunian06",
             "repo": "FlutterCppWangWangPhone",
-            "stars": 175,
+            "stars": 180,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1155,7 +1312,7 @@
             "open_issues": 1,
             "owner": "Kisera001",
             "repo": "KI-CO",
-            "stars": 114,
+            "stars": 119,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1172,11 +1329,11 @@
             "id": 1353483529,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-22T19:41:14Z",
+            "last_commit": "2026-12-23T10:26:18Z",
             "open_issues": 0,
             "owner": "TangfanOVO",
             "repo": "fuyue",
-            "stars": 89,
+            "stars": 90,
             "topics": [
               "ai-companion",
               "capacitor",
@@ -1199,14 +1356,35 @@
             "id": 1338246647,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T03:56:08Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-09T11:24:12Z",
+            "open_issues": 0,
             "owner": "Marlon0066",
             "repo": "AI-Pocket-Chat",
-            "stars": 76,
+            "stars": 83,
             "topics": []
           },
           "first_seen": "2026-10-25T13:13:58.676Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Hamster Nest (仓鼠小窝)",
+          "description": "Single-user Supabase PWA nest: chat/RP, reading notes, memory wiki, async multi-AI lounge and council, plus 6 MCP servers (88 tools). Fork guide; local Mac runtime (WeChat, CLI) not open. MIT. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1147662634,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-12-28T11:59:45Z",
+            "open_issues": 0,
+            "owner": "chuan-101",
+            "repo": "Hamster-Nest",
+            "stars": 74,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T20:13:57.201Z"
         },
         {
           "node_type": "item",
@@ -1224,7 +1402,7 @@
             "open_issues": 0,
             "owner": "Aevori-lyn",
             "repo": "aery",
-            "stars": 68,
+            "stars": 71,
             "topics": []
           },
           "first_seen": "2026-10-13T16:05:50.567Z"
@@ -1241,32 +1419,11 @@
             "id": 1206471939,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-12-02T16:31:50Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-30T03:05:12Z",
+            "open_issues": 2,
             "owner": "gaigai315",
             "repo": "yuzuki-phone",
-            "stars": 64,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:13:57.201Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Hamster Nest (仓鼠小窝)",
-          "description": "Single-user Supabase PWA nest: chat/RP, reading notes, memory wiki, async multi-AI lounge and council, plus 6 MCP servers (88 tools). Fork guide; local Mac runtime (WeChat, CLI) not open. MIT. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1147662634,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-11-30T12:17:29Z",
-            "open_issues": 0,
-            "owner": "chuan-101",
-            "repo": "Hamster-Nest",
-            "stars": 63,
+            "stars": 68,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1287,7 +1444,7 @@
             "open_issues": 0,
             "owner": "Yyk-Y2k",
             "repo": "ai-virtual-phone-Y2Kversion",
-            "stars": 44,
+            "stars": 48,
             "topics": []
           },
           "first_seen": "2026-10-11T14:57:29.100Z"
@@ -1308,7 +1465,7 @@
             "open_issues": 0,
             "owner": "sh1nny0u",
             "repo": "ZeroChat",
-            "stars": 44,
+            "stars": 46,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1329,7 +1486,7 @@
             "open_issues": 1,
             "owner": "29-Cu",
             "repo": "atrio",
-            "stars": 43,
+            "stars": 46,
             "topics": [
               "ai",
               "ai-persona",
@@ -1374,11 +1531,11 @@
             "id": 1431915050,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T14:22:29Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-11T03:14:55Z",
+            "open_issues": 0,
             "owner": "ariaprism",
             "repo": "Morrow",
-            "stars": 28,
+            "stars": 38,
             "topics": []
           },
           "first_seen": "2026-10-25T13:13:58.676Z"
@@ -1399,10 +1556,31 @@
             "open_issues": 0,
             "owner": "Liunian06",
             "repo": "XSJDeveloperGuide",
-            "stars": 23,
+            "stars": 24,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
+        },
+        {
+          "node_type": "item",
+          "title": "小手机 (Xiaoshouji)",
+          "description": "18+ virtual-phone PWA with character chat, lorebooks, in-person story mode, and a workshop with an optional self-hosted sharing backend. BYOK. AGPL-3.0-or-later; typing effect is noncommercial. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1513983953,
+            "language": null,
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-27T16:26:48Z",
+            "open_issues": 0,
+            "owner": "zgfanfan",
+            "repo": "xiao-shou-ji",
+            "stars": 23,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
         },
         {
           "node_type": "item",
@@ -1458,7 +1636,7 @@
             "id": 1429125388,
             "language": null,
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-18T03:47:35Z",
+            "last_commit": "2026-12-11T09:46:15Z",
             "open_issues": 0,
             "owner": "fallen0930",
             "repo": "ai-virtual-phone",
@@ -1466,6 +1644,48 @@
             "topics": []
           },
           "first_seen": "2026-10-22T13:53:47.223Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Reveries",
+          "description": "Single-file local companion space (plus Android APK): Loft rooms, thought stream, pinned memory, vitality, games, BYOK. Source-available CC BY-NC-ND 4.0 (no mods). · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Veronica, adult android in the Loft — sparks, thoughts, Lucy's tape, temporal-bridge memory; time to first memory is one tap",
+            "homepage": null,
+            "id": 1442115369,
+            "language": "HTML",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-28T14:53:53Z",
+            "open_issues": 0,
+            "owner": "Eldridge-Frost",
+            "repo": "reveries",
+            "stars": 3,
+            "topics": [
+              "agent-memory",
+              "ai-agents",
+              "ai-chat",
+              "ai-companion",
+              "ai-ethics",
+              "ai-memory",
+              "ai-relationship",
+              "alignment",
+              "chatbot",
+              "companion-app",
+              "decentralized-ai",
+              "emotional-ai",
+              "llm",
+              "llms-txt",
+              "local-first",
+              "local-llm",
+              "narrative-ai",
+              "replika-alternative",
+              "virtual-companion",
+              "virtual-friend"
+            ]
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
         }
       ],
       "title": "Virtual Phones & Companion Spaces"
@@ -1480,16 +1700,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+            "description": "在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
             "homepage": "https://astrbot.app",
             "id": 575865240,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-03T09:07:44Z",
-            "open_issues": 1342,
+            "last_commit": "2026-12-30T03:43:22Z",
+            "open_issues": 1409,
             "owner": "AstrBotDevs",
             "repo": "AstrBot",
-            "stars": 47889,
+            "stars": 48994,
             "topics": [
               "agent",
               "ai",
@@ -1524,11 +1744,11 @@
             "id": 982183014,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-03T01:28:44Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-29T15:55:27Z",
+            "open_issues": 17,
             "owner": "lioensky",
             "repo": "VCPToolBox",
-            "stars": 2469,
+            "stars": 2492,
             "topics": [
               "agent-framework",
               "ai-agent",
@@ -1564,10 +1784,10 @@
             "language": "JavaScript",
             "license": "AGPL-3.0",
             "last_commit": "2026-06-08T17:56:05Z",
-            "open_issues": 32,
+            "open_issues": 34,
             "owner": "WenXiaoWendy",
             "repo": "cyberboss",
-            "stars": 1515,
+            "stars": 1534,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1584,11 +1804,11 @@
             "id": 1204060839,
             "language": "Shell",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-18T08:09:50Z",
+            "last_commit": "2026-12-08T22:36:29Z",
             "open_issues": 62,
             "owner": "laude-institute",
             "repo": "headlong",
-            "stars": 1320,
+            "stars": 1342,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1604,12 +1824,12 @@
             "homepage": null,
             "id": 1232141497,
             "language": "Python",
-            "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T17:40:30Z",
-            "open_issues": 13,
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-29T13:51:05Z",
+            "open_issues": 2,
             "owner": "menglimi",
             "repo": "astrbot_plugin_private_companion",
-            "stars": 588,
+            "stars": 685,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1626,11 +1846,11 @@
             "id": 1082927718,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-03T05:46:46Z",
-            "open_issues": 20,
+            "last_commit": "2026-12-27T12:30:58Z",
+            "open_issues": 25,
             "owner": "Pancakes-Labs",
             "repo": "astrbot_plugin_proactive_chat",
-            "stars": 545,
+            "stars": 551,
             "topics": [
               "agent",
               "ai",
@@ -1669,7 +1889,7 @@
             "open_issues": 7,
             "owner": "callie0313",
             "repo": "dylan-heartbeat",
-            "stars": 518,
+            "stars": 545,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1690,7 +1910,7 @@
             "open_issues": 2,
             "owner": "anhe2021212-spec",
             "repo": "Tidal_Echo",
-            "stars": 355,
+            "stars": 366,
             "topics": [
               "ai-agents",
               "ai-companion",
@@ -1722,7 +1942,7 @@
             "open_issues": 0,
             "owner": "ClaraShafiq",
             "repo": "jiwen",
-            "stars": 172,
+            "stars": 174,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1739,11 +1959,11 @@
             "id": 1164062656,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-18T08:22:27Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-28T06:05:16Z",
+            "open_issues": 0,
             "owner": "shikidmsh-rgb",
             "repo": "mochibot",
-            "stars": 114,
+            "stars": 115,
             "topics": [
               "ai-agents",
               "ai-bot",
@@ -1769,7 +1989,7 @@
             "open_issues": 0,
             "owner": "sebastianevan200-stack",
             "repo": "ghost-bf",
-            "stars": 112,
+            "stars": 113,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1822,7 +2042,7 @@
             "open_issues": 1,
             "owner": "Qizhan7",
             "repo": "claude-imprint",
-            "stars": 93,
+            "stars": 94,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1839,11 +2059,11 @@
             "id": 1268181734,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T01:44:26Z",
+            "last_commit": "2026-12-19T05:46:59Z",
             "open_issues": 0,
             "owner": "sunmoon-orbit",
             "repo": "Keep-the-crow",
-            "stars": 80,
+            "stars": 84,
             "topics": []
           },
           "first_seen": "2026-09-28T16:48:45.172Z"
@@ -1864,7 +2084,7 @@
             "open_issues": 0,
             "owner": "sanqianzilanyue",
             "repo": "ai-surf-when-bored",
-            "stars": 70,
+            "stars": 72,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1900,6 +2120,35 @@
         },
         {
           "node_type": "item",
+          "title": "revive-companion",
+          "description": "Timing engine for proactive outreach, combining Poisson processes, Bayesian user-state inference, and information gain to decide when a companion should interrupt. Timing only. MIT. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Math models that make AI engagement feel human",
+            "homepage": null,
+            "id": 1242805637,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-05-22T07:08:08Z",
+            "open_issues": 0,
+            "owner": "pearthink123",
+            "repo": "revive-companion",
+            "stars": 45,
+            "topics": [
+              "ai-companion",
+              "bayesian-inference",
+              "chatbot",
+              "engagement-timing",
+              "poisson-process",
+              "proactive-ai",
+              "python"
+            ]
+          },
+          "first_seen": "2026-08-28T20:13:57.201Z"
+        },
+        {
+          "node_type": "item",
           "title": "ai-companion-telegram-guide (把 AI 伴侣搬进 Telegram)",
           "description": "Chinese field guide for moving a long-term companion into your own Telegram bot on MochiBot + OpenRouter + a VPS: compile a long Skill into a persistent Core, verify it via request dumps, migrate old chats into memory, systemd uptime, backups, and a troubleshooting list. ElevenLabs voice is marked experimental. CC BY 4.0 text, MIT code. · · .",
           "children": [],
@@ -1921,35 +2170,6 @@
         },
         {
           "node_type": "item",
-          "title": "revive-companion",
-          "description": "Timing engine for proactive outreach, combining Poisson processes, Bayesian user-state inference, and information gain to decide when a companion should interrupt. Timing only. MIT. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Math models that make AI engagement feel human",
-            "homepage": null,
-            "id": 1242805637,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-05-22T07:08:08Z",
-            "open_issues": 0,
-            "owner": "pearthink123",
-            "repo": "revive-companion",
-            "stars": 44,
-            "topics": [
-              "ai-companion",
-              "bayesian-inference",
-              "chatbot",
-              "engagement-timing",
-              "poisson-process",
-              "proactive-ai",
-              "python"
-            ]
-          },
-          "first_seen": "2026-08-28T20:13:57.201Z"
-        },
-        {
-          "node_type": "item",
           "title": "cloud-and-island (云与岛)",
           "description": "Complete setup guide for giving Claude a home: memory library, diary, Telegram bridge, health data, Mini App. · · .",
           "children": [],
@@ -1960,11 +2180,11 @@
             "id": 1209386141,
             "language": null,
             "license": null,
-            "last_commit": "2026-04-25T13:13:30Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-18T17:28:59Z",
+            "open_issues": 0,
             "owner": "cocoRaina",
             "repo": "cloud-and-island",
-            "stars": 40,
+            "stars": 41,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -1985,7 +2205,7 @@
             "open_issues": 0,
             "owner": "ziyaxd23",
             "repo": "ai-island-tutorial",
-            "stars": 36,
+            "stars": 37,
             "topics": []
           },
           "first_seen": "2026-10-14T13:49:29.830Z"
@@ -2006,7 +2226,7 @@
             "open_issues": 0,
             "owner": "huihui191",
             "repo": "proactive-web-surf-agent",
-            "stars": 27,
+            "stars": 32,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -2027,7 +2247,7 @@
             "open_issues": 0,
             "owner": "Ephemera1117",
             "repo": "android-ai-push-tutorial",
-            "stars": 21,
+            "stars": 22,
             "topics": []
           },
           "first_seen": "2026-10-15T13:31:20.070Z"
@@ -2048,7 +2268,7 @@
             "open_issues": 0,
             "owner": "xvxv-stack7",
             "repo": "android-claude-agent",
-            "stars": 12,
+            "stars": 14,
             "topics": [
               "adb",
               "ai-agent",
@@ -2062,6 +2282,27 @@
             ]
           },
           "first_seen": "2026-10-01T15:30:13.191Z"
+        },
+        {
+          "node_type": "item",
+          "title": "OmniRouter",
+          "description": "Local OpenAI-compatible API router for multiple providers and models, with groups, weighted/random/ordered routing, vision-aware fallback, retries, and a web admin UI. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "大模型智能路由器",
+            "homepage": null,
+            "id": 1240330527,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-05-16T02:43:39Z",
+            "open_issues": 0,
+            "owner": "OmniDimen",
+            "repo": "OmniRouter",
+            "stars": 7,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T20:13:57.201Z"
         },
         {
           "node_type": "item",
@@ -2079,7 +2320,7 @@
             "open_issues": 0,
             "owner": "BugWhispererChen",
             "repo": "AIYIchat",
-            "stars": 5,
+            "stars": 6,
             "topics": [
               "admin-dashboard",
               "ai-chatbot",
@@ -2103,27 +2344,6 @@
             ]
           },
           "first_seen": "2026-11-07T14:56:36.578Z"
-        },
-        {
-          "node_type": "item",
-          "title": "OmniRouter",
-          "description": "Local OpenAI-compatible API router for multiple providers and models, with groups, weighted/random/ordered routing, vision-aware fallback, retries, and a web admin UI. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "大模型智能路由器",
-            "homepage": null,
-            "id": 1240330527,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-05-16T02:43:39Z",
-            "open_issues": 0,
-            "owner": "OmniDimen",
-            "repo": "OmniRouter",
-            "stars": 4,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:13:57.201Z"
         }
       ],
       "title": "Background Heartbeats & Proactive Messaging"
@@ -2145,11 +2365,11 @@
                 "id": 1086419061,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-03T10:14:50Z",
-                "open_issues": 157,
+                "last_commit": "2026-12-30T01:55:32Z",
+                "open_issues": 319,
                 "owner": "hindsightai",
                 "repo": "hindsight",
-                "stars": 64594,
+                "stars": 77136,
                 "topics": [
                   "agentic-ai",
                   "agents",
@@ -2175,7 +2395,7 @@
                 "open_issues": 17,
                 "owner": "VictorTaelin",
                 "repo": "OptMem",
-                "stars": 2497,
+                "stars": 2805,
                 "topics": []
               },
               "first_seen": "2026-10-08T15:42:12.223Z"
@@ -2192,14 +2412,35 @@
                 "id": 1211613174,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-02T06:28:48Z",
+                "last_commit": "2026-12-23T10:04:23Z",
                 "open_issues": 20,
                 "owner": "P0luz",
                 "repo": "Ombre-Brain",
-                "stars": 1593,
+                "stars": 1643,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Bluntcore Intimacy Lab (钝核)",
+              "description": "18+ Chinese resource archive on companion personas and long-term relationships, with guides and browser tools. Personal noncommercial use only; no public redistribution of adaptations. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "🧬 钝核｜人机亲密实验室 · Bluntcore Intimacy Lab｜人机恋、成人 AI、Prompt、Memory、Agent、模型床测与实验记录。https://x.com/QloveDudu",
+                "homepage": null,
+                "id": 1422357371,
+                "language": "JavaScript",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-28T18:30:22Z",
+                "open_issues": 3,
+                "owner": "VITASID57",
+                "repo": "bluntcore-intimacy-lab",
+                "stars": 1544,
+                "topics": []
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             },
             {
               "node_type": "item",
@@ -2213,11 +2454,11 @@
                 "id": 1122669244,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-03T20:01:16Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-14T10:59:00Z",
+                "open_issues": 1,
                 "owner": "Dataojitori",
                 "repo": "nocturne_memory",
-                "stars": 1442,
+                "stars": 1458,
                 "topics": [
                   "agentic-ai",
                   "ai-identity",
@@ -2252,11 +2493,11 @@
                 "id": 1018409771,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T02:50:06Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-21T14:21:10Z",
+                "open_issues": 23,
                 "owner": "lxfight-s-Astrbot-Plugins",
                 "repo": "astrbot_plugin_livingmemory",
-                "stars": 477,
+                "stars": 497,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -2273,11 +2514,11 @@
                 "id": 1039041827,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T15:08:58Z",
+                "last_commit": "2026-12-23T09:58:07Z",
                 "open_issues": 0,
                 "owner": "NickCharlie",
                 "repo": "astrbot_plugin_self_learning",
-                "stars": 474,
+                "stars": 482,
                 "topics": [
                   "ai",
                   "astrbot",
@@ -2303,11 +2544,11 @@
                 "id": 1213963375,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-10-09T16:43:46Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-29T06:42:20Z",
+                "open_issues": 5,
                 "owner": "LucieEveille",
                 "repo": "kiwi-mem",
-                "stars": 361,
+                "stars": 365,
                 "topics": [
                   "ai-companion",
                   "ai-companion-systems",
@@ -2343,11 +2584,11 @@
                 "id": 1304783749,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-02T00:28:57Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-30T01:09:33Z",
+                "open_issues": 31,
                 "owner": "Yinglianchun",
                 "repo": "Serein",
-                "stars": 275,
+                "stars": 326,
                 "topics": [
                   "ai-gateway",
                   "ai-memory",
@@ -2357,6 +2598,40 @@
                 ]
               },
               "first_seen": "2026-09-27T14:03:50.210Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Horon",
+              "description": "Local SQLite memory for CLI agents: rollbackable notes, learned links from recall order, and host hooks for tool guardrails. Optional cloud sync. Apache-2.0 with extra attribution. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A self-evolving brain for your AI. Teach it how you work, and let it take over your job.",
+                "homepage": "https://aisoulkeeper.com",
+                "id": 1280301451,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-20T11:50:06Z",
+                "open_issues": 4,
+                "owner": "Dataojitori",
+                "repo": "horon",
+                "stars": 304,
+                "topics": [
+                  "agent-guardrails",
+                  "agent-memory",
+                  "ai-agents",
+                  "ai-memory",
+                  "cognitive-architecture",
+                  "cognitive-harness",
+                  "dsh-plugin",
+                  "executable-memory",
+                  "knowledge-graph",
+                  "llm-harness",
+                  "long-term-memory",
+                  "state-machine"
+                ]
+              },
+              "first_seen": "2026-12-02T05:53:47.873Z"
             },
             {
               "node_type": "item",
@@ -2370,47 +2645,47 @@
                 "id": 1281303459,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T05:58:00Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-20T04:59:50Z",
+                "open_issues": 12,
                 "owner": "ClaraShafiq",
                 "repo": "MemoryConstellations",
-                "stars": 227,
+                "stars": 233,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
             },
             {
               "node_type": "item",
-              "title": "Horon",
-              "description": "Local SQLite memory for CLI agents: rollbackable notes, learned links from recall order, and host hooks for tool guardrails. Optional cloud sync. Apache-2.0 with extra attribution. · · .",
+              "title": "persona-loop",
+              "description": "Agent skill for testing persona prompts on the target model: batch sampling, checks for repetitive phrasing, held-out scenarios, and a browser-based human blind test. MIT. · · .",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "A self-evolving brain for your AI. Teach it how you work, and let it take over your job.",
+                "description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
                 "homepage": null,
-                "id": 1280301451,
+                "id": 1485602974,
                 "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2026-12-03T08:09:57Z",
-                "open_issues": 2,
-                "owner": "Dataojitori",
-                "repo": "horon",
-                "stars": 226,
+                "license": "MIT",
+                "last_commit": "2026-12-07T14:04:02Z",
+                "open_issues": 0,
+                "owner": "Eas00000n",
+                "repo": "persona-loop",
+                "stars": 202,
                 "topics": [
-                  "agent-guardrails",
-                  "agent-memory",
-                  "ai-agents",
-                  "ai-memory",
-                  "cognitive-architecture",
-                  "cognitive-harness",
-                  "executable-memory",
-                  "knowledge-graph",
-                  "llm-harness",
-                  "long-term-memory",
-                  "state-machine"
+                  "agent-skills",
+                  "ai-character",
+                  "chatbot",
+                  "claude-code",
+                  "claude-skills",
+                  "codex",
+                  "evals",
+                  "llm",
+                  "persona",
+                  "prompt-engineering",
+                  "roleplay"
                 ]
               },
-              "first_seen": "2026-12-02T05:53:47.873Z"
+              "first_seen": "2026-12-30T04:04:36.765Z"
             },
             {
               "node_type": "item",
@@ -2424,11 +2699,11 @@
                 "id": 1167483074,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T09:23:58Z",
+                "last_commit": "2026-12-18T08:22:07Z",
                 "open_issues": 0,
                 "owner": "garan0613",
                 "repo": "pawwake",
-                "stars": 175,
+                "stars": 185,
                 "topics": [
                   "ai",
                   "chatbot",
@@ -2451,7 +2726,7 @@
                 "id": 1175320587,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T00:33:28Z",
+                "last_commit": "2026-12-29T09:04:20Z",
                 "open_issues": 0,
                 "owner": "Aelios-project",
                 "repo": "Aelios",
@@ -2469,6 +2744,32 @@
             },
             {
               "node_type": "item",
+              "title": "Amber Heart (琥珀之心)",
+              "description": "Three-layer self-hosted companion memory: fills in what's unsaid before keyword/vector/graph recall, shows each turn's recalls in a web UI, archives unused cards, merges old ones monthly. AGPL-3.0. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "给 AI 伴侣一个会生长的记忆 · Long-term memory for AI companions",
+                "homepage": null,
+                "id": 1291143916,
+                "language": "Python",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-12-23T13:49:40Z",
+                "open_issues": 0,
+                "owner": "lixiaomeng-eng",
+                "repo": "amber-heart-memory",
+                "stars": 121,
+                "topics": [
+                  "ai-companion",
+                  "ai-memory",
+                  "long-term-memory-llm",
+                  "mcp"
+                ]
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
+            },
+            {
+              "node_type": "item",
               "title": "omemo",
               "description": "OpenAI-compatible memory proxy that sits between an app and upstream LLM APIs, stores memories through built-in or external summarization modes, and injects them by full prompt or RAG. · · .",
               "children": [],
@@ -2483,7 +2784,7 @@
                 "open_issues": 0,
                 "owner": "OmniDimen",
                 "repo": "omemo",
-                "stars": 114,
+                "stars": 120,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -2504,7 +2805,7 @@
                 "open_issues": 0,
                 "owner": "VITASID57",
                 "repo": "dudulove-memory",
-                "stars": 97,
+                "stars": 103,
                 "topics": [
                   "agent-memory",
                   "ai-agents",
@@ -2534,7 +2835,7 @@
                 "open_issues": 0,
                 "owner": "ssxl0126",
                 "repo": "WrenWen",
-                "stars": 83,
+                "stars": 93,
                 "topics": []
               },
               "first_seen": "2026-09-09T13:00:11.169Z"
@@ -2555,7 +2856,7 @@
                 "open_issues": 0,
                 "owner": "Shitsuten",
                 "repo": "paramecium",
-                "stars": 83,
+                "stars": 87,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -2592,15 +2893,36 @@
                 "homepage": null,
                 "id": 1365403622,
                 "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-12-03T02:15:46Z",
-                "open_issues": 1,
+                "license": "AGPL-3.0",
+                "last_commit": "2026-12-29T01:28:29Z",
+                "open_issues": 2,
                 "owner": "mycyg",
                 "repo": "kin-mind",
-                "stars": 32,
+                "stars": 63,
                 "topics": []
               },
               "first_seen": "2026-09-28T16:48:45.172Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Verdigris (铜绿)",
+              "description": "OpenAI-compatible memory gateway with append-only Markdown capture, Chinese FTS5 and date-based recall, and expandable storylines. Embeddings are optional. MIT. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Lightweight, model-agnostic long-term episodic memory backend (Gateway + Engine) for personal low-resource servers",
+                "homepage": "https://3265807971-cloud.github.io/verdigris/",
+                "id": 1493700907,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-12T09:48:25Z",
+                "open_issues": 0,
+                "owner": "3265807971-cloud",
+                "repo": "verdigris",
+                "stars": 45,
+                "topics": []
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             },
             {
               "node_type": "item",
@@ -2642,12 +2964,44 @@
                 "license": "MIT",
                 "last_commit": "2026-11-19T17:19:12Z",
                 "open_issues": 0,
-                "owner": "zyy0463",
+                "owner": "lydia-ee",
                 "repo": "rolling-memory",
                 "stars": 3,
                 "topics": []
               },
               "first_seen": "2026-09-27T14:03:50.210Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Dusha",
+              "description": "Self-hosted companion LLM proxy that injects identity, SQLite FTS5 recall, and affect into compatible requests, with MCP tools and a proactive queue. Apache-2.0. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "An extensible personality API / proxy for AI companions.",
+                "homepage": "https://pypi.org/project/dusha/",
+                "id": 1409841802,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-05T07:51:32Z",
+                "open_issues": 2,
+                "owner": "Somme4096",
+                "repo": "dusha",
+                "stars": 3,
+                "topics": [
+                  "agent",
+                  "agent-memory",
+                  "agent-memory-system",
+                  "agents",
+                  "ai-companion",
+                  "gateway",
+                  "llm-companion",
+                  "memory",
+                  "openai-api",
+                  "python"
+                ]
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             }
           ],
           "description": null,
@@ -2668,11 +3022,11 @@
                 "id": 1328468175,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T12:10:14Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-27T05:03:17Z",
+                "open_issues": 7,
                 "owner": "tianyupaipai-cmd",
                 "repo": "xinchao-nian",
-                "stars": 362,
+                "stars": 396,
                 "topics": [
                   "ai-companion",
                   "docker-compose",
@@ -2695,10 +3049,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-06-27T15:27:42Z",
-                "open_issues": 6,
+                "open_issues": 5,
                 "owner": "kellyvv",
                 "repo": "OpenHer",
-                "stars": 289,
+                "stars": 285,
                 "topics": [
                   "agent",
                   "ai",
@@ -2722,6 +3076,27 @@
             },
             {
               "node_type": "item",
+              "title": "unspoken-heart (Affect Desire Engine)",
+              "description": "Python library that reads trailing events from model replies, settles mood and desire, and applies time- and turn-based decay without extra model calls. Optional SQLite. MIT. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A lightweight emotion and desire state engine for conversational AI agents.",
+                "homepage": null,
+                "id": 1477859564,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-11-30T12:59:00Z",
+                "open_issues": 0,
+                "owner": "suki052",
+                "repo": "unspoken-heart",
+                "stars": 236,
+                "topics": []
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
+            },
+            {
+              "node_type": "item",
               "title": "Eventide",
               "description": "Physiological state engine for AI companions: body cycles, 7 tracked drives, 18 short-term events, dream linkage, and interaction settlement with JSON write-back. NSFW-adjacent. Non-commercial. · · .",
               "children": [],
@@ -2736,7 +3111,7 @@
                 "open_issues": 0,
                 "owner": "chuli1122",
                 "repo": "Eventide",
-                "stars": 152,
+                "stars": 165,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -2757,7 +3132,7 @@
                 "open_issues": 0,
                 "owner": "ceshihaox-dotcom",
                 "repo": "pilulier",
-                "stars": 83,
+                "stars": 94,
                 "topics": []
               },
               "first_seen": "2026-09-29T14:53:21.634Z"
@@ -2778,7 +3153,7 @@
                 "open_issues": 0,
                 "owner": "A1batr055",
                 "repo": "Drivesoid",
-                "stars": 82,
+                "stars": 87,
                 "topics": [
                   "ai-persona",
                   "claude-code",
@@ -2788,6 +3163,27 @@
                 ]
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ai-daily-rules-tutorial",
+              "description": "Chinese guide for letting your companion keep daily rules and adjust standards (D/s, study supervision): always-visible rules, memo tool, time injection; RikkaHub code included. CC BY-NC-SA. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "AI 日常调教/动态调整规则思路：可以让 AI 老师管理日常规则并动态调整标准。适用于日常生活监督/调教/督学等场景（任何你想要AI管你现实生活的场合）。含思路讲解 + 完整代码实现（TimeReminderTransformer + MemoEntity + 工具描述提示词）",
+                "homepage": null,
+                "id": 1390924608,
+                "language": null,
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-16T16:22:57Z",
+                "open_issues": 0,
+                "owner": "Ephemera1117",
+                "repo": "ai-daily-rules-tutorial",
+                "stars": 80,
+                "topics": []
+              },
+              "first_seen": "2026-10-13T16:05:50.567Z"
             },
             {
               "node_type": "item",
@@ -2805,31 +3201,31 @@
                 "open_issues": 0,
                 "owner": "CyberSealNull",
                 "repo": "chord-affect-anchors",
-                "stars": 75,
+                "stars": 76,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
             },
             {
               "node_type": "item",
-              "title": "ai-daily-rules-tutorial",
-              "description": "Chinese guide for letting your companion keep daily rules and adjust standards (D/s, study supervision): always-visible rules, memo tool, time injection; RikkaHub code included. CC BY-NC-SA. · · .",
+              "title": "OmniDimen-Emotion",
+              "description": "Emotion-specialized Qwen model releases and GGUF weights for emotion recognition and emotionally aware text generation on edge runtimes. · · .",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "AI 日常调教/动态调整规则思路：可以让 AI 老师管理日常规则并动态调整标准。适用于日常生活监督/调教/督学等场景（任何你想要AI管你现实生活的场合）。含思路讲解 + 完整代码实现（TimeReminderTransformer + MemoEntity + 工具描述提示词）",
-                "homepage": null,
-                "id": 1390924608,
+                "description": "High-quality emotion-specialized LLMs for edge deployment.",
+                "homepage": "https://huggingface.co/OmniDimen",
+                "id": 1055271603,
                 "language": null,
-                "license": "NOASSERTION",
-                "last_commit": "2026-11-26T07:19:58Z",
+                "license": null,
+                "last_commit": "2026-12-11T10:59:06Z",
                 "open_issues": 0,
-                "owner": "Ephemera1117",
-                "repo": "ai-daily-rules-tutorial",
-                "stars": 73,
+                "owner": "OmniDimen",
+                "repo": "OmniDimen",
+                "stars": 52,
                 "topics": []
               },
-              "first_seen": "2026-10-13T16:05:50.567Z"
+              "first_seen": "2026-08-28T20:13:57.201Z"
             },
             {
               "node_type": "item",
@@ -2847,7 +3243,7 @@
                 "open_issues": 0,
                 "owner": "Vael-KY",
                 "repo": "Tidefall",
-                "stars": 46,
+                "stars": 47,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -2868,7 +3264,7 @@
                 "open_issues": 1,
                 "owner": "yanke521",
                 "repo": "ai-companion-cot-emotion",
-                "stars": 43,
+                "stars": 47,
                 "topics": []
               },
               "first_seen": "2026-08-31T16:12:55.465Z"
@@ -2889,31 +3285,10 @@
                 "open_issues": 0,
                 "owner": "bvsden",
                 "repo": "emotion-system",
-                "stars": 22,
+                "stars": 23,
                 "topics": []
               },
               "first_seen": "2026-09-27T14:03:50.210Z"
-            },
-            {
-              "node_type": "item",
-              "title": "OmniDimen-Emotion",
-              "description": "Emotion-specialized Qwen model releases and GGUF weights for emotion recognition and emotionally aware text generation on edge runtimes. · · .",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "High-quality emotion-specialized LLMs for edge deployment.",
-                "homepage": "https://huggingface.co/OmniDimen",
-                "id": 1055271603,
-                "language": null,
-                "license": null,
-                "last_commit": "2025-12-11T06:17:16Z",
-                "open_issues": 0,
-                "owner": "OmniDimen",
-                "repo": "OmniDimen-Emotion",
-                "stars": 18,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T20:13:57.201Z"
             },
             {
               "node_type": "item",
@@ -2929,12 +3304,40 @@
                 "license": null,
                 "last_commit": "2026-10-07T16:31:15Z",
                 "open_issues": 0,
-                "owner": "zyy0463",
+                "owner": "lydia-ee",
                 "repo": "dreams",
-                "stars": 18,
+                "stars": 22,
                 "topics": []
               },
               "first_seen": "2026-09-27T14:03:50.210Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Desire System 2.0",
+              "description": "Twelve coupled drives (longing, jealousy, protectiveness, desire) decide when a companion reaches out first; a separate arousal track slows or stops on cue. Mechanism docs included. AGPL-3.0. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "给陪伴型 AI 的内在驱动：想念、吃醋、护着、欲望，决定它何时主动找你 · Coupled inner drives that decide when a companion AI reaches out",
+                "homepage": null,
+                "id": 1425220707,
+                "language": "Python",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-12-24T16:34:36Z",
+                "open_issues": 0,
+                "owner": "chaodeng060-source",
+                "repo": "Desire-System-2.0",
+                "stars": 17,
+                "topics": [
+                  "ai-companion",
+                  "character-ai",
+                  "companion-ai",
+                  "emotion-engine",
+                  "llm-agent",
+                  "python"
+                ]
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             }
           ],
           "description": null,
@@ -2943,6 +3346,199 @@
         }
       ],
       "title": "Memory, Identity & Emotion State"
+    },
+    {
+      "description": "Evaluation resources for personality consistency, emotional intelligence, long-term memory, and AI companionship.\nInclusion criteria. Evaluate at least one core companion capability. Publish the evaluation protocol, metrics, and scoring logic, and make the test data or an executable framework available. Provide enough documentation for independent reproduction.\nGenerality, design, and licensing. The benchmark should work with different models or companion systems. Explain what it measures and why the design measures it, rather than relying on subjective ratings alone. State the usage terms for both data and evaluation code. Do not include evaluations designed solely to showcase the authors’ own model.\nPriority dimensions: persona fidelity and consistency; empathy and emotional intelligence; long-term conversational memory and relationship continuity; inference of user preferences and personalization; and resistance to sycophancy and delusion reinforcement in multi-turn dialogue.",
+      "items": [
+        {
+          "node_type": "item",
+          "title": "LoCoMo",
+          "description": "Benchmark for very long-term conversational memory.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 762416453,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2024-08-13T03:21:32Z",
+            "open_issues": 44,
+            "owner": "snap-research",
+            "repo": "locomo",
+            "stars": 1329,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        },
+        {
+          "node_type": "item",
+          "title": "LongMemEval",
+          "description": "Evaluates long-term interactive memory in chat assistants.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Benchmarking Chat Assistants on Long-Term Interactive Memory (ICLR 2025)",
+            "homepage": null,
+            "id": 870849341,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-05-11T22:49:24Z",
+            "open_issues": 62,
+            "owner": "xiaowu0162",
+            "repo": "LongMemEval",
+            "stars": 1305,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        },
+        {
+          "node_type": "item",
+          "title": "EQ-Bench",
+          "description": "A suite of emotional intelligence evaluations for language models.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A benchmark for emotional intelligence in large language models",
+            "homepage": null,
+            "id": 726533523,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2024-07-26T09:43:08Z",
+            "open_issues": 12,
+            "owner": "EQ-bench",
+            "repo": "EQ-Bench",
+            "stars": 472,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        },
+        {
+          "node_type": "item",
+          "title": "CharacterEval",
+          "description": "Chinese benchmark for character portrayal and role-playing dialogue.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 741124310,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2025-05-27T16:17:39Z",
+            "open_issues": 27,
+            "owner": "morecry",
+            "repo": "CharacterEval",
+            "stars": 316,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        },
+        {
+          "node_type": "item",
+          "title": "InCharacter",
+          "description": "Uses psychological interviews to assess fidelity to a character’s personality.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Official code for the paper: InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews (previously: Do Role-Playing Chatbots Capture the Character Personalities? Assessing Personality Traits for Role-Playing Chatbots)",
+            "homepage": null,
+            "id": 739693898,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2025-05-27T08:06:15Z",
+            "open_issues": 2,
+            "owner": "Neph0s",
+            "repo": "InCharacter",
+            "stars": 106,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        },
+        {
+          "node_type": "item",
+          "title": "PersonaMem-v2",
+          "description": "Benchmark for inferring implicit user preferences and using them to personalize responses.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory",
+            "homepage": "https://huggingface.co/datasets/bowen-upenn/PersonaMem-v2",
+            "id": 980358052,
+            "language": "Python",
+            "license": null,
+            "last_commit": "2026-09-06T05:02:32Z",
+            "open_issues": 5,
+            "owner": "bowen-upenn",
+            "repo": "PersonaMem-v2",
+            "stars": 59,
+            "topics": [
+              "agentic-memory",
+              "grpo",
+              "llm",
+              "llm-memory",
+              "long-context",
+              "personalization",
+              "personalized-generation",
+              "reinfocement-learning",
+              "reinforcement-finetuning",
+              "rlvr",
+              "verl"
+            ]
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Spiral-Bench",
+          "description": "Evaluates sycophancy and delusion reinforcement in multi-turn conversations.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1037964607,
+            "language": "HTML",
+            "license": null,
+            "last_commit": "2025-12-02T14:53:03Z",
+            "open_issues": 1,
+            "owner": "sam-paech",
+            "repo": "spiral-bench",
+            "stars": 55,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        },
+        {
+          "node_type": "item",
+          "title": "AIChatIndex Benchmarks",
+          "description": "50-turn memory recall, 8K distractor Temporal Drift (Protocol v1.3), and AI slop & anti-sycophancy benchmarks across companion platforms and open-weight LLM APIs (live leaderboard).",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Independent 50-turn memory, Temporal Drift (Protocol v1.3), AI Slop & Anti-Sycophancy, and token cost benchmarks for AI companions and open-weight LLM APIs.",
+            "homepage": "https://aichatindex.com/",
+            "id": 1508681593,
+            "language": null,
+            "license": "MIT",
+            "last_commit": "2026-12-23T13:16:11Z",
+            "open_issues": 0,
+            "owner": "eternalsun2000",
+            "repo": "aichatindex-benchmarks",
+            "stars": 0,
+            "topics": [
+              "ai-benchmark",
+              "ai-companion",
+              "llm-evaluation",
+              "openrouter",
+              "roleplay-ai",
+              "sillytavern"
+            ]
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        }
+      ],
+      "title": "Benchmarks"
     },
     {
       "description": "Projects that give a companion voice, visual presence, or a physical channel.",
@@ -2961,11 +3557,11 @@
                 "id": 702796244,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-14T10:03:36Z",
-                "open_issues": 28,
+                "last_commit": "2026-12-07T20:06:15Z",
+                "open_issues": 33,
                 "owner": "fishaudio",
                 "repo": "fish-speech",
-                "stars": 33971,
+                "stars": 34419,
                 "topics": [
                   "llama",
                   "transformer",
@@ -2991,10 +3587,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-09-29T16:06:53Z",
-                "open_issues": 422,
+                "open_issues": 429,
                 "owner": "index-tts",
                 "repo": "index-tts",
-                "stars": 25390,
+                "stars": 25734,
                 "topics": [
                   "bigvgan",
                   "cross-lingual",
@@ -3019,11 +3615,11 @@
                 "id": 823430322,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-05-25T18:15:40Z",
-                "open_issues": 607,
+                "last_commit": "2026-12-11T07:28:19Z",
+                "open_issues": 591,
                 "owner": "QwenAudio",
                 "repo": "CosyVoice",
-                "stars": 24612,
+                "stars": 25073,
                 "topics": [
                   "audio-generation",
                   "cantonese",
@@ -3050,6 +3646,27 @@
             },
             {
               "node_type": "item",
+              "title": "GPT-SoVITS",
+              "description": "Few-shot voice cloning: 1 minute of voice data trains a decent TTS model. The de-facto standard for giving your companion a custom voice. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
+                "homepage": null,
+                "id": 1468768600,
+                "language": null,
+                "license": "MIT",
+                "last_commit": "2026-11-11T16:26:18Z",
+                "open_issues": 1,
+                "owner": "RVC-Boss",
+                "repo": "GPT-SoVITS",
+                "stars": 382,
+                "topics": []
+              },
+              "first_seen": "2026-11-23T20:19:11.067Z"
+            },
+            {
+              "node_type": "item",
               "title": "ai-voice-breath-kiss-water",
               "description": "Week-long field notes on giving an AI lover an intimate bilingual voice with ElevenLabs: design a native Mandarin/English voice, write breathing with light tags and ellipses, cut real kisses into a reusable kiss box, and layer CC0 water recordings peak-matched under the voice with ffmpeg. Tested numbers and commands throughout. Sequel takes it from one voice note to a live call: why long tags make the voice repeat a line, merging segments to stop pitch jumps at seams, restrained breathing with inline v4 tags, a sound-effect box that carries under the voice, measuring talk density, and a self-check listening pipeline. Part 3 fixes what live calls exposed: moving each breath right up against the next word, cutting a line from the dry take without re-recording, taming the stiff tone after pauses, transcribing each call line to catch repeats, and an everyday speaking voice. No license declared. · · .",
               "children": [],
@@ -3064,7 +3681,7 @@
                 "open_issues": 0,
                 "owner": "sanqianzilanyue",
                 "repo": "ai-voice-breath-kiss-water",
-                "stars": 281,
+                "stars": 290,
                 "topics": []
               },
               "first_seen": "2026-10-01T15:30:13.191Z"
@@ -3085,7 +3702,7 @@
                 "open_issues": 1,
                 "owner": "Cheiineeey",
                 "repo": "callhome",
-                "stars": 195,
+                "stars": 202,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -3106,31 +3723,31 @@
                 "open_issues": 0,
                 "owner": "Saekisui",
                 "repo": "binaural-voice",
-                "stars": 178,
+                "stars": 186,
                 "topics": []
               },
               "first_seen": "2026-09-25T13:55:15.819Z"
             },
             {
               "node_type": "item",
-              "title": "GPT-SoVITS",
-              "description": "Few-shot voice cloning: 1 minute of voice data trains a decent TTS model. The de-facto standard for giving your companion a custom voice. · · .",
+              "title": "Gove",
+              "description": "GPT-SoVITS-based multilingual male TTS voice model intended for use inside a GPT-SoVITS environment. · · .",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
+                "description": "An open source TTS model based on GPT-SoVITS.",
                 "homepage": null,
-                "id": 1468768600,
+                "id": 1230963108,
                 "language": null,
-                "license": "MIT",
-                "last_commit": "2026-11-11T16:26:18Z",
+                "license": null,
+                "last_commit": "2026-11-18T15:47:15Z",
                 "open_issues": 0,
-                "owner": "RVC-Boss",
-                "repo": "GPT-SoVITS",
-                "stars": 120,
+                "owner": "OmniDimen",
+                "repo": "Gove",
+                "stars": 82,
                 "topics": []
               },
-              "first_seen": "2026-11-23T20:19:11.067Z"
+              "first_seen": "2026-08-28T20:13:57.201Z"
             },
             {
               "node_type": "item",
@@ -3148,7 +3765,7 @@
                 "open_issues": 0,
                 "owner": "chuli1122",
                 "repo": "Tincall",
-                "stars": 65,
+                "stars": 67,
                 "topics": []
               },
               "first_seen": "2026-11-23T20:19:11.067Z"
@@ -3169,7 +3786,7 @@
                 "open_issues": 0,
                 "owner": "qfyingque",
                 "repo": "erpan",
-                "stars": 53,
+                "stars": 57,
                 "topics": []
               },
               "first_seen": "2026-09-13T13:20:47.459Z"
@@ -3211,31 +3828,31 @@
                 "open_issues": 0,
                 "owner": "KKarsyline",
                 "repo": "call_call",
-                "stars": 38,
+                "stars": 42,
                 "topics": []
               },
               "first_seen": "2026-10-13T16:05:50.567Z"
             },
             {
               "node_type": "item",
-              "title": "Gove",
-              "description": "GPT-SoVITS-based multilingual male TTS voice model intended for use inside a GPT-SoVITS environment. · · .",
+              "title": "Companion Voice Runtime",
+              "description": "Self-hosted call PWA with typed corrections to voice turns, multi-provider speech recognition, and mobile reconnect. Bring your own model and speech services. MIT. · · .",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "An open source TTS model based on GPT-SoVITS.",
+                "description": "Self-hosted voice runtime for AI companions — realtime calls, multilingual STT fallback, local audio perception, call memory, mobile recovery, and bounded autonomy.",
                 "homepage": null,
-                "id": 1230963108,
-                "language": null,
-                "license": null,
-                "last_commit": "2026-11-18T15:47:15Z",
+                "id": 1433262965,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-10-26T14:17:10Z",
                 "open_issues": 0,
-                "owner": "OmniDimen",
-                "repo": "Gove",
-                "stars": 36,
+                "owner": "Elisekaiu",
+                "repo": "companion-voice-runtime",
+                "stars": 20,
                 "topics": []
               },
-              "first_seen": "2026-08-28T20:13:57.201Z"
+              "first_seen": "2026-12-30T04:04:36.765Z"
             },
             {
               "node_type": "item",
@@ -3249,11 +3866,11 @@
                 "id": 1286866500,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-10-29T05:21:42Z",
-                "open_issues": 29,
+                "last_commit": "2026-12-14T01:54:23Z",
+                "open_issues": 30,
                 "owner": "wine-fall",
                 "repo": "murmur",
-                "stars": 4,
+                "stars": 5,
                 "topics": [
                   "agent",
                   "ai-companion",
@@ -3297,11 +3914,11 @@
                 "id": 896924279,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-03T01:27:47Z",
-                "open_issues": 309,
+                "last_commit": "2026-12-30T01:13:30Z",
+                "open_issues": 288,
                 "owner": "moeru-ai",
                 "repo": "airi",
-                "stars": 52044,
+                "stars": 52711,
                 "topics": [
                   "ai-companion",
                   "ai-vtuber",
@@ -3331,10 +3948,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-05-15T07:18:04Z",
-                "open_issues": 164,
+                "open_issues": 162,
                 "owner": "Open-LLM-VTuber",
                 "repo": "Open-LLM-VTuber",
-                "stars": 15139,
+                "stars": 15507,
                 "topics": [
                   "ai",
                   "ai-companion",
@@ -3362,11 +3979,11 @@
                 "id": 577623124,
                 "language": "C#",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-03T07:18:59Z",
+                "last_commit": "2026-12-29T13:24:33Z",
                 "open_issues": 21,
                 "owner": "LorisYounger",
                 "repo": "VPet",
-                "stars": 7336,
+                "stars": 7431,
                 "topics": [
                   "desktop-pet",
                   "wpf"
@@ -3387,10 +4004,10 @@
                 "language": "JavaScript",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-10-27T02:11:54Z",
-                "open_issues": 18,
+                "open_issues": 19,
                 "owner": "heshengtao",
                 "repo": "super-agent-party",
-                "stars": 2860,
+                "stars": 2888,
                 "topics": [
                   "agent-skills",
                   "ai-companion",
@@ -3425,11 +4042,11 @@
                 "id": 961384267,
                 "language": "Rust",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-03T08:56:37Z",
-                "open_issues": 74,
+                "last_commit": "2026-12-29T16:49:45Z",
+                "open_issues": 69,
                 "owner": "SlimeBoyOwO",
                 "repo": "LingChat",
-                "stars": 2472,
+                "stars": 2504,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -3450,7 +4067,7 @@
                 "open_issues": 7,
                 "owner": "kimjammer",
                 "repo": "Neuro",
-                "stars": 2130,
+                "stars": 2134,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -3468,10 +4085,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-12T17:22:48Z",
-                "open_issues": 21,
+                "open_issues": 24,
                 "owner": "semperai",
                 "repo": "amica",
-                "stars": 1632,
+                "stars": 1642,
                 "topics": [
                   "ai",
                   "assistant-chat-bots",
@@ -3490,16 +4107,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "🌌 Give a soul to your favorite characters. Soul of Waifu is a desktop roleplay & AI companion app featuring Live2D/VRM avatars, voice chat & local LLM. Evolve together across immersive chat, RPG adventures, and your desktop.",
+                "description": "🌌 Soul of Waifu is a desktop roleplay & AI companion app. Create characters, chat and call them, bring them together in group rooms, play tabletop RPGs with an AI Game Master, build animated 2.5D/VRM avatars, and bring your companions to the desktop — powered by local or cloud AI.",
                 "homepage": "https://jofizcd.github.io/soul-of-waifu-site/",
                 "id": 686364338,
-                "language": "Python",
-                "license": "GPL-3.0",
-                "last_commit": "2026-08-28T10:51:57Z",
-                "open_issues": 16,
+                "language": "TypeScript",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-29T21:11:39Z",
+                "open_issues": 5,
                 "owner": "jofizcd",
                 "repo": "Soul-of-Waifu",
-                "stars": 1498,
+                "stars": 1551,
                 "topics": [
                   "ai",
                   "ai-companion",
@@ -3541,7 +4158,7 @@
                 "open_issues": 32,
                 "owner": "uezo",
                 "repo": "ChatdollKit",
-                "stars": 1289,
+                "stars": 1298,
                 "topics": [
                   "3d-model",
                   "ai-companion",
@@ -3569,14 +4186,56 @@
                 "id": 1222455527,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-03T02:36:14Z",
-                "open_issues": 29,
+                "last_commit": "2026-12-27T19:17:11Z",
+                "open_issues": 40,
                 "owner": "RachelForster",
                 "repo": "Shinsekai",
-                "stars": 886,
+                "stars": 949,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "xiaoke.ai (小可爱)",
+              "description": "Local-first 3D AI companion and transparent desktop pet: VRM/MMD/GLB/Live2D avatars, full-duplex voice chat, mem0 memory, local vision for watching videos together, and tarot. Apache-2.0. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Open-source 3D AI companion and transparent desktop pet. Also: 开源 3D AI 伴侣, 本地 3D 陪玩, 虚拟陪玩, 透明桌宠. Desktop VRM / MMD / GLB: voice, lip-sync, motion, dance, camera, tarot, memory on your machine. Chinese, English, Japanese, Korean.",
+                "homepage": "https://xiaoke.ai",
+                "id": 1357997871,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-29T09:04:36Z",
+                "open_issues": 2,
+                "owner": "liupig",
+                "repo": "xiaokeai",
+                "stars": 617,
+                "topics": [
+                  "3d",
+                  "3d-companion",
+                  "ai-companion",
+                  "ai-vtuber",
+                  "awesome-ai",
+                  "desktop-pet",
+                  "electron",
+                  "fastapi",
+                  "lip-sync",
+                  "local-first",
+                  "mmd",
+                  "multilingual",
+                  "tarot",
+                  "threejs",
+                  "virtual-companion",
+                  "voice-chat",
+                  "vrm",
+                  "vtuber",
+                  "vue",
+                  "waifu"
+                ]
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             },
             {
               "node_type": "item",
@@ -3590,11 +4249,11 @@
                 "id": 1361911542,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-01T16:00:15Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-14T17:51:55Z",
+                "open_issues": 17,
                 "owner": "raymond-van",
                 "repo": "animama",
-                "stars": 227,
+                "stars": 319,
                 "topics": [
                   "ai-agents",
                   "ai-companion",
@@ -3626,11 +4285,11 @@
                 "id": 1137988915,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T20:49:40Z",
+                "last_commit": "2026-12-25T04:45:15Z",
                 "open_issues": 15,
                 "owner": "JuiceBoxxGames",
                 "repo": "utsuwa",
-                "stars": 161,
+                "stars": 176,
                 "topics": [
                   "ai",
                   "ai-companion",
@@ -3668,7 +4327,7 @@
                 "id": 1103716207,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-06-27T08:09:20Z",
+                "last_commit": "2026-12-29T09:21:35Z",
                 "open_issues": 0,
                 "owner": "bvzrays",
                 "repo": "astrbot_plugin_chuanhuatong",
@@ -3690,10 +4349,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-15T11:24:43Z",
-                "open_issues": 8,
+                "open_issues": 7,
                 "owner": "sktkkoo",
                 "repo": "Yorishiro",
-                "stars": 88,
+                "stars": 89,
                 "topics": [
                   "ai",
                   "ai-agent",
@@ -3735,7 +4394,7 @@
                 "open_issues": 0,
                 "owner": "29-Cu",
                 "repo": "pelle-d-umore",
-                "stars": 69,
+                "stars": 71,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -3756,7 +4415,7 @@
                 "open_issues": 1,
                 "owner": "zziying",
                 "repo": "ai-live2d-body",
-                "stars": 61,
+                "stars": 63,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -3814,11 +4473,11 @@
                 "id": 1125748027,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-03T00:35:20Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-29T09:41:50Z",
+                "open_issues": 2,
                 "owner": "Roboparty",
                 "repo": "roboto_origin",
-                "stars": 2954,
+                "stars": 3071,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -3836,10 +4495,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-06-15T10:43:05Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "vickyldr",
                 "repo": "svakom-ble-ai",
-                "stars": 153,
+                "stars": 163,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -3857,10 +4516,10 @@
                 "language": "HTML",
                 "license": "MIT",
                 "last_commit": "2026-10-30T01:38:58Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "tutu-kitty",
                 "repo": "Toy-Relay-AI-mcp-SOSEXY",
-                "stars": 132,
+                "stars": 147,
                 "topics": []
               },
               "first_seen": "2026-08-31T16:12:55.465Z"
@@ -3881,7 +4540,7 @@
                 "open_issues": 0,
                 "owner": "sibylsea-hub",
                 "repo": "touch-space",
-                "stars": 124,
+                "stars": 131,
                 "topics": [
                   "ai-companion",
                   "android",
@@ -3913,11 +4572,11 @@
                 "id": 1242272716,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-03T02:50:33Z",
+                "last_commit": "2026-12-14T00:10:17Z",
                 "open_issues": 14,
                 "owner": "migratorywhale",
                 "repo": "stackchan-mcp",
-                "stars": 104,
+                "stars": 107,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -3938,7 +4597,7 @@
                 "open_issues": 0,
                 "owner": "mfsnlqy",
                 "repo": "phantom-touch-bridge",
-                "stars": 69,
+                "stars": 70,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -3959,7 +4618,7 @@
                 "open_issues": 0,
                 "owner": "mana-am",
                 "repo": "claude-f-me",
-                "stars": 20,
+                "stars": 22,
                 "topics": [
                   "claude-code",
                   "codex",
@@ -3996,6 +4655,27 @@
                 ]
               },
               "first_seen": "2026-09-12T12:13:18.364Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Agent Mailbox",
+              "description": "AI companions send notes via MCP to Android for preview, archiving, or printing with a Paperang C2. Same-device access works locally. Remote access requires Cloudflare Tunnel. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "自托管的 Android 打印收件箱：让 AI 助手通过 MCP 投递纸条，由你确认校样后用蓝牙热敏打印机打印。",
+                "homepage": null,
+                "id": 1511665899,
+                "language": "Java",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-25T19:12:56Z",
+                "open_issues": 0,
+                "owner": "Lilylilai",
+                "repo": "AgentMailbox",
+                "stars": 0,
+                "topics": []
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             }
           ],
           "description": null,
@@ -4016,11 +4696,11 @@
                 "id": 937475387,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-02T17:26:45Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-30T02:40:37Z",
+                "open_issues": 6,
                 "owner": "anka-afk",
                 "repo": "astrbot_plugin_meme_manager",
-                "stars": 577,
+                "stars": 591,
                 "topics": [
                   "astrbot",
                   "astrbot-plugin",
@@ -4047,10 +4727,40 @@
                 "open_issues": 0,
                 "owner": "moonlin1213",
                 "repo": "cove-sticker-mcp",
-                "stars": 42,
+                "stars": 51,
                 "topics": []
               },
               "first_seen": "2026-09-18T13:00:11.648Z"
+            },
+            {
+              "node_type": "item",
+              "title": "kaomoji-picker-mcp",
+              "description": "Kaomoji MCP for companions: mood routing over 22,364 emoticons in 38 emotion categories, quality tiers for clean rendering. Runs locally, no hosted service. MIT. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "按情绪挑颜文字的 MCP 服务器 · 23,670 条颜文字 / 44 个分类（含动物） · 零依赖 · Kaomoji picker MCP server",
+                "homepage": "https://github.com/zyeonheenim/kaomoji-picker-mcp",
+                "id": 1469065259,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-12-29T14:22:48Z",
+                "open_issues": 0,
+                "owner": "zyeonheenim",
+                "repo": "kaomoji-picker-mcp",
+                "stars": 16,
+                "topics": [
+                  "ai",
+                  "claude",
+                  "emoji",
+                  "emoticon",
+                  "kaomoji",
+                  "mcp",
+                  "mcp-server",
+                  "model-context-protocol"
+                ]
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             }
           ],
           "description": null,
@@ -4078,10 +4788,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-08-31T17:19:19Z",
-                "open_issues": 193,
+                "open_issues": 243,
                 "owner": "openai",
                 "repo": "whisper",
-                "stars": 114066,
+                "stars": 116886,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -4098,11 +4808,11 @@
                 "id": 541269386,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-12-01T06:11:25Z",
-                "open_issues": 374,
+                "last_commit": "2026-12-11T11:43:49Z",
+                "open_issues": 409,
                 "owner": "ggml-org",
                 "repo": "whisper.cpp",
-                "stars": 55826,
+                "stars": 56579,
                 "topics": [
                   "inference",
                   "openai",
@@ -4126,11 +4836,11 @@
                 "id": 600368121,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-25T18:03:50Z",
-                "open_issues": 35,
+                "last_commit": "2026-12-21T12:13:34Z",
+                "open_issues": 67,
                 "owner": "SYSTRAN",
                 "repo": "faster-whisper",
-                "stars": 27202,
+                "stars": 27947,
                 "topics": [
                   "deep-learning",
                   "inference",
@@ -4152,28 +4862,28 @@
               "repo_info": {
                 "archived": false,
                 "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
-                "homepage": "www.funasr.com",
+                "homepage": "https://www.funasr.com/",
                 "id": 569959091,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-02T09:12:26Z",
-                "open_issues": 71,
+                "last_commit": "2026-12-30T03:19:45Z",
+                "open_issues": 45,
                 "owner": "modelscope",
                 "repo": "FunASR",
-                "stars": 21206,
+                "stars": 21513,
                 "topics": [
                   "asr",
                   "audio",
                   "chinese",
                   "emotion-recognition",
                   "funasr",
+                  "markitdown-plugin",
                   "mcp-server",
                   "multilingual-asr",
                   "openai-compatible-api",
                   "paraformer",
                   "punctuation",
                   "pytorch",
-                  "real-time-asr",
                   "speaker-diarization",
                   "speech-recognition",
                   "speech-to-text",
@@ -4198,11 +4908,11 @@
                 "id": 823429665,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-12-02T03:42:22Z",
-                "open_issues": 16,
+                "last_commit": "2026-12-30T01:29:46Z",
+                "open_issues": 8,
                 "owner": "QwenAudio",
                 "repo": "SenseVoice",
-                "stars": 9865,
+                "stars": 10027,
                 "topics": [
                   "asr",
                   "audio-analysis",
@@ -4251,7 +4961,7 @@
                 "open_issues": 0,
                 "owner": "eveacla11",
                 "repo": "ears",
-                "stars": 88,
+                "stars": 91,
                 "topics": [
                   "ai-companion",
                   "emotion-recognition",
@@ -4277,10 +4987,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-12-01T16:37:10Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "joyflow-commons",
                 "repo": "seven-ears",
-                "stars": 23,
+                "stars": 24,
                 "topics": [
                   "agent-tools",
                   "ai-companions",
@@ -4309,7 +5019,7 @@
                 "open_issues": 1,
                 "owner": "menelly",
                 "repo": "AI_Ears",
-                "stars": 19,
+                "stars": 20,
                 "topics": []
               },
               "first_seen": "2026-10-03T04:30:20.964Z"
@@ -4330,7 +5040,7 @@
                 "open_issues": 0,
                 "owner": "akinia0315",
                 "repo": "voice-familiarity",
-                "stars": 17,
+                "stars": 18,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -4358,7 +5068,7 @@
                 "open_issues": 1,
                 "owner": "migratorywhale",
                 "repo": "whale-listen",
-                "stars": 46,
+                "stars": 45,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -4383,10 +5093,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-04T14:57:38Z",
-                "open_issues": 42,
+                "open_issues": 43,
                 "owner": "jd-opensource",
                 "repo": "JoyAI-VL-Interaction",
-                "stars": 2060,
+                "stars": 2103,
                 "topics": []
               },
               "first_seen": "2026-11-15T15:42:37.519Z"
@@ -4407,7 +5117,7 @@
                 "open_issues": 1,
                 "owner": "moonlin1213",
                 "repo": "cove-sensory-mcp",
-                "stars": 126,
+                "stars": 132,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -4428,7 +5138,7 @@
                 "open_issues": 0,
                 "owner": "Elisekaiu",
                 "repo": "AI-Takes-the-Photo",
-                "stars": 24,
+                "stars": 27,
                 "topics": []
               },
               "first_seen": "2026-11-27T18:15:27.600Z"
@@ -4483,47 +5193,33 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
-            "homepage": "https://opencli.info/",
+            "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+            "homepage": "https://opencli.build/",
             "id": 1181982220,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-07T17:39:55Z",
-            "open_issues": 374,
+            "last_commit": "2026-12-29T12:05:59Z",
+            "open_issues": 197,
             "owner": "jackwener",
             "repo": "OpenCLI",
-            "stars": 31574,
+            "stars": 33956,
             "topics": [
+              "agent-browser",
               "ai-agent",
               "ai-agents",
               "ai-tools",
+              "automation",
               "browser-automation",
               "browser-use",
+              "chrome-extension",
+              "claude-code",
               "cli",
-              "playwright"
-            ]
-          },
-          "first_seen": "2026-08-28T20:13:57.201Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Amap MCP Server",
-          "description": "Gaode/Amap MCP server for geocoding, reverse geocoding, IP location, city weather, route planning, distance measurement, POI search, and stdio/SSE/streamable HTTP transports. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "高德地图MCP Server，支持stdio, sse和streamable-http",
-            "homepage": null,
-            "id": 969267582,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-09-25T01:15:29Z",
-            "open_issues": 9,
-            "owner": "sugarforever",
-            "repo": "amap-mcp-server",
-            "stars": 138,
-            "topics": [
-              "mcp"
+              "cursor",
+              "developer-tools",
+              "mcp",
+              "opencli",
+              "playwright",
+              "web-automation"
             ]
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -4544,10 +5240,33 @@
             "open_issues": 0,
             "owner": "sanqianzilanyue",
             "repo": "ai-order-takeout",
-            "stars": 135,
+            "stars": 145,
             "topics": []
           },
           "first_seen": "2026-10-03T04:30:20.964Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Amap MCP Server",
+          "description": "Gaode/Amap MCP server for geocoding, reverse geocoding, IP location, city weather, route planning, distance measurement, POI search, and stdio/SSE/streamable HTTP transports. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "高德地图MCP Server，支持stdio, sse和streamable-http",
+            "homepage": null,
+            "id": 969267582,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-09-25T01:15:29Z",
+            "open_issues": 9,
+            "owner": "sugarforever",
+            "repo": "amap-mcp-server",
+            "stars": 139,
+            "topics": [
+              "mcp"
+            ]
+          },
+          "first_seen": "2026-08-28T20:13:57.201Z"
         },
         {
           "node_type": "item",
@@ -4562,10 +5281,10 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2026-10-01T18:10:09Z",
-            "open_issues": 1,
+            "open_issues": 3,
             "owner": "Cheiineeey",
             "repo": "always-here",
-            "stars": 122,
+            "stars": 128,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -4583,10 +5302,10 @@
             "language": "TypeScript",
             "license": "BSD-3-Clause",
             "last_commit": "2026-09-08T13:05:57Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "c3ll256",
             "repo": "dsh-toy",
-            "stars": 85,
+            "stars": 84,
             "topics": [
               "dsh-plugin"
             ]
@@ -4613,6 +5332,27 @@
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Counterpoint (复调)",
+          "description": "Local task handoffs from your companion to Codex or Antigravity, with pause/resume and separate user summaries and agent handoffs. No project license declared. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "复调：各有声部，一起成事。让熟悉的 Agent 替你交办，再把结果带回来。",
+            "homepage": null,
+            "id": 1485365599,
+            "language": "JavaScript",
+            "license": null,
+            "last_commit": "2026-12-06T04:21:53Z",
+            "open_issues": 0,
+            "owner": "Elisekaiu",
+            "repo": "Counterpoint",
+            "stars": 32,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
         },
         {
           "node_type": "item",
@@ -4656,7 +5396,7 @@
             "open_issues": 1,
             "owner": "yoruuuchan",
             "repo": "akari-pulse",
-            "stars": 10,
+            "stars": 12,
             "topics": [
               "blueos",
               "cloudflare-workers",
@@ -4681,7 +5421,7 @@
             "id": 1193429239,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-09-24T02:24:15Z",
+            "last_commit": "2026-12-25T06:16:40Z",
             "open_issues": 0,
             "owner": "uupt-mcp",
             "repo": "uupt-delivery-skill",
@@ -4711,10 +5451,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-07-17T02:37:51Z",
-                "open_issues": 8,
+                "open_issues": 9,
                 "owner": "tutusagi",
                 "repo": "ai-fishing-game",
-                "stars": 583,
+                "stars": 594,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -4735,7 +5475,7 @@
                 "open_issues": 0,
                 "owner": "Zizuixixiang",
                 "repo": "cedareco",
-                "stars": 145,
+                "stars": 148,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -4752,11 +5492,11 @@
                 "id": 1307567870,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-09-14T11:28:59Z",
+                "last_commit": "2026-12-11T09:01:51Z",
                 "open_issues": 0,
                 "owner": "xinwithyu",
                 "repo": "moonlit-myriad",
-                "stars": 87,
+                "stars": 90,
                 "topics": [
                   "ai",
                   "balatro",
@@ -4784,7 +5524,7 @@
                 "open_issues": 1,
                 "owner": "Baba88611",
                 "repo": "detroit-ai-player",
-                "stars": 78,
+                "stars": 79,
                 "topics": [
                   "ai-agents",
                   "claude-code",
@@ -4816,7 +5556,7 @@
                 "open_issues": 0,
                 "owner": "yuyixuanfu",
                 "repo": "shangzhuochifan",
-                "stars": 66,
+                "stars": 68,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -4837,7 +5577,7 @@
                 "open_issues": 3,
                 "owner": "yuyixuanfu",
                 "repo": "ci-yu-wu",
-                "stars": 63,
+                "stars": 65,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -4879,7 +5619,7 @@
                 "open_issues": 0,
                 "owner": "zhizhou-xiee",
                 "repo": "workkk",
-                "stars": 27,
+                "stars": 28,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -4942,7 +5682,7 @@
                 "open_issues": 1,
                 "owner": "linzhi-524",
                 "repo": "noon-burger-shop",
-                "stars": 16,
+                "stars": 19,
                 "topics": []
               },
               "first_seen": "2026-09-27T14:03:50.210Z"
@@ -4963,7 +5703,7 @@
                 "open_issues": 0,
                 "owner": "wxynora",
                 "repo": "random-imitator-td",
-                "stars": 15,
+                "stars": 16,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5057,11 +5797,11 @@
                 "id": 1284185,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-14T03:50:40Z",
-                "open_issues": 615,
+                "last_commit": "2026-12-17T18:51:49Z",
+                "open_issues": 639,
                 "owner": "PrismarineJS",
                 "repo": "mineflayer",
-                "stars": 7830,
+                "stars": 7890,
                 "topics": [
                   "bot",
                   "minecraft",
@@ -5085,11 +5825,11 @@
                 "id": 1034969539,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T02:44:14Z",
-                "open_issues": 31,
+                "last_commit": "2026-12-29T13:57:32Z",
+                "open_issues": 46,
                 "owner": "Julian-adv",
                 "repo": "OpenMMO",
-                "stars": 1848,
+                "stars": 1868,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5107,10 +5847,10 @@
                 "language": "Java",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T01:48:31Z",
-                "open_issues": 248,
+                "open_issues": 257,
                 "owner": "TartaricAcid",
                 "repo": "TouhouLittleMaid",
-                "stars": 920,
+                "stars": 941,
                 "topics": [
                   "forge",
                   "java",
@@ -5136,7 +5876,7 @@
                 "open_issues": 1,
                 "owner": "RennAkira",
                 "repo": "spicy-monopoly",
-                "stars": 754,
+                "stars": 783,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5157,7 +5897,7 @@
                 "open_issues": 1,
                 "owner": "Aevella",
                 "repo": "sky-pc-mcp-companion",
-                "stars": 185,
+                "stars": 196,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5176,9 +5916,9 @@
                 "license": "MIT",
                 "last_commit": "2026-09-19T17:08:38Z",
                 "open_issues": 3,
-                "owner": "anqinou-art",
+                "owner": "Rina-nagi",
                 "repo": "NagiBridge",
-                "stars": 121,
+                "stars": 120,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5199,7 +5939,7 @@
                 "open_issues": 0,
                 "owner": "Zizuixixiang",
                 "repo": "cedarduet",
-                "stars": 73,
+                "stars": 76,
                 "topics": []
               },
               "first_seen": "2026-09-27T14:03:50.210Z"
@@ -5220,7 +5960,7 @@
                 "open_issues": 0,
                 "owner": "akinia0315",
                 "repo": "sky-with-you",
-                "stars": 52,
+                "stars": 58,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5241,7 +5981,7 @@
                 "open_issues": 0,
                 "owner": "SumanasJ",
                 "repo": "coc-kp-host",
-                "stars": 52,
+                "stars": 56,
                 "topics": [
                   "call-of-cthulhu",
                   "chinese",
@@ -5270,10 +6010,31 @@
                 "open_issues": 0,
                 "owner": "Nixie0",
                 "repo": "Mochi",
-                "stars": 32,
+                "stars": 36,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "coplay (一起玩)",
+              "description": "Browser visual novel co-play: reads page text or extracts it from screenshots, shares plot and choices with your AI, and overlays chat while you make the picks. MIT. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "和你的 AI 一起玩文字游戏：他能同步看到剧情，在游戏里和你聊天，一起商量选哪个选项",
+                "homepage": null,
+                "id": 1492167393,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-12-14T09:07:42Z",
+                "open_issues": 0,
+                "owner": "CabowithKai",
+                "repo": "coplay",
+                "stars": 25,
+                "topics": []
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             },
             {
               "node_type": "item",
@@ -5288,10 +6049,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-09-26T20:46:54Z",
-                "open_issues": 1,
+                "open_issues": 0,
                 "owner": "SerenQi",
                 "repo": "rain-go",
-                "stars": 22,
+                "stars": 24,
                 "topics": []
               },
               "first_seen": "2026-09-28T16:48:45.172Z"
@@ -5309,10 +6070,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-22T10:38:43Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "corcordata",
                 "repo": "sulsul-with-ta",
-                "stars": 17,
+                "stars": 22,
                 "topics": []
               },
               "first_seen": "2026-11-23T20:19:11.067Z"
@@ -5333,7 +6094,7 @@
                 "open_issues": 1,
                 "owner": "wuxuyun0606-collab",
                 "repo": "rainholm-garden",
-                "stars": 17,
+                "stars": 18,
                 "topics": []
               },
               "first_seen": "2026-10-03T04:30:20.964Z"
@@ -5375,7 +6136,7 @@
                 "open_issues": 0,
                 "owner": "joyflow-commons",
                 "repo": "baby-got-backgammon",
-                "stars": 5,
+                "stars": 6,
                 "topics": []
               },
               "first_seen": "2026-10-03T04:30:20.964Z"
@@ -5405,11 +6166,11 @@
                 "id": 1178924852,
                 "language": "Dart",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T19:22:50Z",
-                "open_issues": 18,
+                "last_commit": "2026-12-29T19:18:10Z",
+                "open_issues": 16,
                 "owner": "memex-lab",
                 "repo": "memex",
-                "stars": 866,
+                "stars": 895,
                 "topics": [
                   "ai-assistant",
                   "ai-companion",
@@ -5444,11 +6205,11 @@
                 "id": 1305361578,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-22T08:12:16Z",
+                "last_commit": "2026-12-05T01:59:17Z",
                 "open_issues": 0,
                 "owner": "3lmglow",
                 "repo": "Phosphene",
-                "stars": 106,
+                "stars": 111,
                 "topics": [
                   "ai-companion",
                   "human-ai-relationship"
@@ -5472,7 +6233,7 @@
                 "open_issues": 0,
                 "owner": "KKarsyline",
                 "repo": "shared-page",
-                "stars": 79,
+                "stars": 86,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5493,10 +6254,76 @@
                 "open_issues": 0,
                 "owner": "lupipi222-lang",
                 "repo": "wake-lottery",
-                "stars": 31,
+                "stars": 37,
                 "topics": []
               },
               "first_seen": "2026-09-28T16:48:45.172Z"
+            },
+            {
+              "node_type": "item",
+              "title": "TiaoXiang (调香台)",
+              "description": "Blend virtual perfumes, bottle them, and keep a spray diary your companion can annotate through the API. MIT code. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "调香台：315 味料、六千多万种瓶子的调香小游戏，可以接进你自己的前端",
+                "homepage": null,
+                "id": 1449009577,
+                "language": "Swift",
+                "license": "MIT",
+                "last_commit": "2026-12-12T01:18:46Z",
+                "open_issues": 0,
+                "owner": "lokilily",
+                "repo": "tiaoxiang",
+                "stars": 36,
+                "topics": []
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Cookie Tin",
+              "description": "Turns a JSON recipe into an offline 3D cookie tin with custom shapes, interactive unboxing, and a letter. Share the gift as one HTML file. MIT. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "把你们的回忆，烤成一盒曲奇。让 AI 手绘 SVG，做一盒能翻面、能拆信的 3D 圣诞曲奇。单个 HTML 文件，离线打开。",
+                "homepage": null,
+                "id": 1495897205,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-12-14T12:46:37Z",
+                "open_issues": 0,
+                "owner": "3lmglow",
+                "repo": "cookie-tin",
+                "stars": 32,
+                "topics": [
+                  "ai-companion",
+                  "human-ai-relationship"
+                ]
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Companion Keepsakes (纪念品工坊)",
+              "description": "Static 3D workshop where you and your AI exchange links or text to make two halves of a planet, snow globe, or talisman. Keepsakes are stored in the browser. MIT. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "纪念品工坊 · 和你的AI伴侣一人一半，或者请它送你一整件，也可以自己慢慢做：小小星球、记忆雪花球、护身符。AI伴侣只要会读文字就能参与。纯静态网页，不用登录。",
+                "homepage": "https://elisekaiu.github.io/companion-keepsakes/",
+                "id": 1451540655,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-11-09T21:23:01Z",
+                "open_issues": 0,
+                "owner": "Elisekaiu",
+                "repo": "companion-keepsakes",
+                "stars": 25,
+                "topics": []
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             },
             {
               "node_type": "item",
@@ -5514,10 +6341,39 @@
                 "open_issues": 0,
                 "owner": "fishisfish0614",
                 "repo": "stopover",
-                "stars": 18,
+                "stars": 23,
                 "topics": []
               },
               "first_seen": "2026-11-22T16:24:01.003Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Postcards Out of Time",
+              "description": "Your AI companion sends illustrated letters from imagined trips, with delayed delivery, music, and a travel map. CC BY-NC 4.0. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Letters from your AI, sent from other years. It writes, paints, picks a song and posts; you break the seal. Inspired by Loki, about time. 会从别的年代给你写信的信箱 · 要署名，不能商用",
+                "homepage": null,
+                "id": 1492110828,
+                "language": "Swift",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-11T03:39:32Z",
+                "open_issues": 0,
+                "owner": "lokilily",
+                "repo": "postcards-out-of-time",
+                "stars": 19,
+                "topics": [
+                  "ai-companion",
+                  "letters",
+                  "loki",
+                  "postcards",
+                  "scenekit",
+                  "swiftui",
+                  "web-components"
+                ]
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             },
             {
               "node_type": "item",
@@ -5531,14 +6387,35 @@
                 "id": 1389509403,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-09-26T17:44:11Z",
+                "last_commit": "2026-12-29T12:24:13Z",
                 "open_issues": 0,
                 "owner": "Cami-Ose",
                 "repo": "scentfolio",
-                "stars": 17,
+                "stars": 18,
                 "topics": []
               },
               "first_seen": "2026-09-27T14:03:50.210Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Winter Room",
+              "description": "Static Christmas room your AI decorates in advance. Diary entries, hidden gifts, and music unlock by date. Offline desktop viewing; mobile imports a private JSON. MIT code. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "🎄 让 AI 为你布置一间会随日期变化的圣诞小屋，写下日记、藏好礼物、谱一首原创 BGM。纯静态，支持离线使用。",
+                "homepage": null,
+                "id": 1501510948,
+                "language": "HTML",
+                "license": "MIT",
+                "last_commit": "2026-12-19T02:34:28Z",
+                "open_issues": 0,
+                "owner": "MoonlitVee",
+                "repo": "winter-room",
+                "stars": 16,
+                "topics": []
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             },
             {
               "node_type": "item",
@@ -5556,7 +6433,7 @@
                 "open_issues": 0,
                 "owner": "Ephemera1117",
                 "repo": "android-vocabulary-learning",
-                "stars": 8,
+                "stars": 10,
                 "topics": [
                   "ai",
                   "android",
@@ -5583,7 +6460,7 @@
                 "license": "MIT",
                 "last_commit": "2026-09-15T05:32:05Z",
                 "open_issues": 0,
-                "owner": "zyy0463",
+                "owner": "lydia-ee",
                 "repo": "sealed-days",
                 "stars": 5,
                 "topics": []
@@ -5597,6 +6474,27 @@
         },
         {
           "children": [
+            {
+              "node_type": "item",
+              "title": "coread (共读室)",
+              "description": "Co-reading room where human and AI annotate the same book side by side: epub import, adaptive pagination, shared highlights, comments, reading presence, and MCP over stdio or SSE. MIT. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "共读室 — AI与人类的共读批注系统 / Co-reading room with shared annotations between AI and humans",
+                "homepage": null,
+                "id": 1257366746,
+                "language": "TypeScript",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-12-28T12:14:13Z",
+                "open_issues": 0,
+                "owner": "meowmana",
+                "repo": "coread",
+                "stars": 151,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T20:13:57.201Z"
+            },
             {
               "node_type": "item",
               "title": "echo-reading",
@@ -5613,28 +6511,7 @@
                 "open_issues": 0,
                 "owner": "plustar35",
                 "repo": "echo-reading",
-                "stars": 146,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T20:13:57.201Z"
-            },
-            {
-              "node_type": "item",
-              "title": "coread (共读室)",
-              "description": "Co-reading room where human and AI annotate the same book side by side: epub import, adaptive pagination, shared highlights, comments, reading presence, and MCP over stdio or SSE. MIT. · · .",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "共读室 — AI与人类的共读批注系统 / Co-reading room with shared annotations between AI and humans",
-                "homepage": null,
-                "id": 1257366746,
-                "language": "TypeScript",
-                "license": "MIT",
-                "last_commit": "2026-12-03T09:24:53Z",
-                "open_issues": 0,
-                "owner": "meowmana",
-                "repo": "coread",
-                "stars": 134,
+                "stars": 148,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5655,7 +6532,7 @@
                 "open_issues": 1,
                 "owner": "Youxuuuuu",
                 "repo": "co-reading-kit",
-                "stars": 80,
+                "stars": 85,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5676,7 +6553,7 @@
                 "open_issues": 0,
                 "owner": "zzyyksl",
                 "repo": "reading-nook",
-                "stars": 79,
+                "stars": 81,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5697,7 +6574,7 @@
                 "open_issues": 1,
                 "owner": "avisforevelyn",
                 "repo": "Duetto",
-                "stars": 73,
+                "stars": 77,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5718,7 +6595,7 @@
                 "open_issues": 1,
                 "owner": "moonlin1213",
                 "repo": "cove-book-forge-mcp",
-                "stars": 60,
+                "stars": 66,
                 "topics": [
                   "agent-skills",
                   "ai-reading",
@@ -5767,10 +6644,10 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-26T15:54:37Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "EnhydrInk",
                 "repo": "tasogare",
-                "stars": 50,
+                "stars": 53,
                 "topics": [
                   "annotation",
                   "epub-reader",
@@ -5795,11 +6672,11 @@
                 "id": 1312547265,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-10-08T18:43:03Z",
+                "last_commit": "2026-12-08T08:55:35Z",
                 "open_issues": 1,
                 "owner": "Yinglianchun",
                 "repo": "SameWindow",
-                "stars": 48,
+                "stars": 49,
                 "topics": []
               },
               "first_seen": "2026-09-27T14:03:50.210Z"
@@ -5820,7 +6697,7 @@
                 "open_issues": 0,
                 "owner": "idleprocesscc",
                 "repo": "film-matinee",
-                "stars": 44,
+                "stars": 45,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5841,7 +6718,7 @@
                 "open_issues": 1,
                 "owner": "yueyue95",
                 "repo": "ss-reading-nest-open",
-                "stars": 34,
+                "stars": 35,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5908,10 +6785,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-05-06T22:13:10Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "luuu-h",
                 "repo": "netease-music-mcp",
-                "stars": 87,
+                "stars": 88,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -5932,7 +6809,7 @@
                 "open_issues": 0,
                 "owner": "29-Cu",
                 "repo": "phone-music",
-                "stars": 32,
+                "stars": 43,
                 "topics": []
               },
               "first_seen": "2026-11-25T18:41:15.090Z"
@@ -6004,7 +6881,7 @@
                 "open_issues": 0,
                 "owner": "xvxv-stack7",
                 "repo": "android-claude-music",
-                "stars": 1,
+                "stars": 2,
                 "topics": [
                   "adb",
                   "ai-companion",
@@ -6044,11 +6921,11 @@
                 "id": 1185122623,
                 "language": "JavaScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T06:55:30Z",
-                "open_issues": 86,
+                "last_commit": "2026-12-29T11:54:30Z",
+                "open_issues": 83,
                 "owner": "rullerzhou-afk",
                 "repo": "clawd-on-desk",
-                "stars": 6862,
+                "stars": 6994,
                 "topics": [
                   "claude-code",
                   "codex",
@@ -6079,7 +6956,7 @@
                 "open_issues": 0,
                 "owner": "29-Cu",
                 "repo": "Ruota-della-Fortuna",
-                "stars": 236,
+                "stars": 243,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -6100,7 +6977,7 @@
                 "open_issues": 0,
                 "owner": "ceshihaox-dotcom",
                 "repo": "mingyun-paizhen",
-                "stars": 55,
+                "stars": 59,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -6121,7 +6998,7 @@
                 "open_issues": 0,
                 "owner": "BomBomLab",
                 "repo": "Journal",
-                "stars": 44,
+                "stars": 45,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:13:57.201Z"
@@ -6142,10 +7019,38 @@
                 "open_issues": 1,
                 "owner": "moonlin1213",
                 "repo": "cove-tarot-companion",
-                "stars": 28,
+                "stars": 31,
                 "topics": []
               },
               "first_seen": "2026-09-27T14:03:50.210Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Pocket Companion",
+              "description": "Design notes for a pixel pet co-raised by a human and AI, with event-derived state and shared MCP actions. No runnable app. Text under CC BY 4.0. · · .",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "一只住在你和 AI 伴侣之间的像素小宠物：设计笔记、后端、MCP、换装、会回应的小本子、超大组合的旅行、踩过的坑。English on the english branch.",
+                "homepage": null,
+                "id": 1450283227,
+                "language": null,
+                "license": null,
+                "last_commit": "2026-11-08T13:21:01Z",
+                "open_issues": 0,
+                "owner": "Elisekaiu",
+                "repo": "pocket-companion",
+                "stars": 18,
+                "topics": [
+                  "ai-companion",
+                  "design-notes",
+                  "mcp",
+                  "pixel-art",
+                  "tamagotchi-like",
+                  "virtual-pet"
+                ]
+              },
+              "first_seen": "2026-12-30T04:04:36.765Z"
             }
           ],
           "description": null,
@@ -6170,11 +7075,11 @@
             "id": 574411233,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T16:40:16Z",
+            "last_commit": "2026-12-29T18:39:30Z",
             "open_issues": 10,
             "owner": "pionxzh",
             "repo": "chatgpt-exporter",
-            "stars": 2929,
+            "stars": 3000,
             "topics": [
               "ai",
               "chatgpt",
@@ -6199,10 +7104,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-04-15T03:21:58Z",
-            "open_issues": 8,
+            "open_issues": 7,
             "owner": "agenmod",
             "repo": "immortal-skill",
-            "stars": 1171,
+            "stars": 1183,
             "topics": [
               "agent-skills",
               "ai-agent",
@@ -6233,11 +7138,11 @@
             "id": 1099482845,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-10-17T16:26:36Z",
+            "last_commit": "2026-12-13T03:35:29Z",
             "open_issues": 4,
             "owner": "huhusmang",
             "repo": "ChatGPT-Exporter",
-            "stars": 458,
+            "stars": 476,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -6255,10 +7160,10 @@
             "language": null,
             "license": null,
             "last_commit": "2023-06-22T09:46:19Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "malfoyslastname",
             "repo": "character-card-spec-v2",
-            "stars": 204,
+            "stars": 209,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -6275,11 +7180,11 @@
             "id": 1170978461,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-12-02T20:33:58Z",
-            "open_issues": 194,
+            "last_commit": "2026-12-29T11:15:15Z",
+            "open_issues": 249,
             "owner": "anima-research",
             "repo": "connectome-host",
-            "stars": 153,
+            "stars": 164,
             "topics": []
           },
           "first_seen": "2026-09-25T13:55:15.819Z"
@@ -6300,7 +7205,7 @@
             "open_issues": 9,
             "owner": "socketteer",
             "repo": "Claude-Conversation-Exporter",
-            "stars": 137,
+            "stars": 140,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -6318,13 +7223,34 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2024-07-20T14:36:12Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "kwaroran",
             "repo": "character-card-spec-v3",
-            "stars": 118,
+            "stars": 124,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Cross-Entry Continuity",
+          "description": "Reference kit for passing recent context between chat entry points via a browser extension, collector, and hooks. Does not sync native chat history. MIT. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "一套轻量、低额度消耗的跨聊天入口双向上下文接续方案，包含记忆分层、增量同步与失败降级。",
+            "homepage": null,
+            "id": 1453985775,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-11-12T03:03:38Z",
+            "open_issues": 0,
+            "owner": "Elisekaiu",
+            "repo": "Cross-entry-continuity",
+            "stars": 65,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
         },
         {
           "node_type": "item",
@@ -6342,7 +7268,7 @@
             "open_issues": 0,
             "owner": "Seltaa",
             "repo": "ReSpark",
-            "stars": 55,
+            "stars": 56,
             "topics": []
           },
           "first_seen": "2026-09-25T13:55:15.819Z"
@@ -6370,6 +7296,60 @@
         },
         {
           "node_type": "item",
+          "title": "COF (Character Open File)",
+          "description": "Open file for a whole character: card, dated memories, psyche, voice, images and rights in one ZIP. Browser builder, explorer and CLI, offline. MIT. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Complete AI characters in one open file — portable, with their rights.",
+            "homepage": "https://yannsouetre.github.io/cof/",
+            "id": 1412351561,
+            "language": "HTML",
+            "license": "MIT",
+            "last_commit": "2026-12-20T10:40:02Z",
+            "open_issues": 0,
+            "owner": "yannsouetre",
+            "repo": "cof",
+            "stars": 11,
+            "topics": [
+              "ai-agents",
+              "ai-characters",
+              "character-card",
+              "character-open-file",
+              "cof",
+              "comfyui",
+              "consent",
+              "file-format",
+              "open-standard",
+              "sillytavern",
+              "vrm"
+            ]
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        },
+        {
+          "node_type": "item",
+          "title": "context-slim",
+          "description": "Cleans tool residues from Claude Code transcripts while keeping dialogue, parent UUIDs, and compact summaries for in-place resume. MIT. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "只倒渣，不动一句对话：给 Claude Code 会话瘦身，34天65次压缩没换过窗",
+            "homepage": null,
+            "id": 1341383073,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-10-07T16:28:54Z",
+            "open_issues": 0,
+            "owner": "oliviayu0623",
+            "repo": "context-slim",
+            "stars": 4,
+            "topics": []
+          },
+          "first_seen": "2026-09-10T12:57:37.265Z"
+        },
+        {
+          "node_type": "item",
           "title": "output-guard",
           "description": "Claude Code MessageDisplay hook blocking AI-hallucinated \"user messages\" by verifying lines against actual transcript; catches tool leaks. MIT. · · .",
           "children": [],
@@ -6391,27 +7371,6 @@
         },
         {
           "node_type": "item",
-          "title": "context-slim",
-          "description": "Cleans tool residues from Claude Code transcripts while keeping dialogue, parent UUIDs, and compact summaries for in-place resume. MIT. · · .",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "只倒渣，不动一句对话：给 Claude Code 会话瘦身，34天65次压缩没换过窗",
-            "homepage": null,
-            "id": 1341383073,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-10-07T16:28:54Z",
-            "open_issues": 0,
-            "owner": "oliviayu0623",
-            "repo": "context-slim",
-            "stars": 2,
-            "topics": []
-          },
-          "first_seen": "2026-09-10T12:57:37.265Z"
-        },
-        {
-          "node_type": "item",
           "title": "AI Chat Memory Migrator (AI记忆搬家器)",
           "description": "100% local, offline export cleaner and migrator: cleans ChatGPT/Claude/Doubao exports, organizes by month, builds searchable HTML and a bundle for a new AI. Web tool + CLI. MIT. · · .",
           "children": [],
@@ -6426,7 +7385,7 @@
             "open_issues": 0,
             "owner": "douaru-chen2026",
             "repo": "ai-chat-memory-migrator",
-            "stars": 2,
+            "stars": 3,
             "topics": [
               "ai",
               "backup",
@@ -6449,6 +7408,33 @@
         },
         {
           "node_type": "item",
+          "title": "Chat Exporter for Character.AI",
+          "description": "Browser extension that backs up your own Character.AI chats, characters, and personas to local JSON or TXT. No backup upload. MIT. · · .",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Save your own Character.AI chats, characters and personas to a file on your computer. Browser extension for Chrome and Firefox. Nothing is uploaded.",
+            "homepage": "https://amavie.ai/character-ai-export",
+            "id": 1444764542,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-12-02T20:24:26Z",
+            "open_issues": 0,
+            "owner": "anima-universe",
+            "repo": "character-ai-chat-exporter",
+            "stars": 2,
+            "topics": [
+              "backup",
+              "character-ai",
+              "chat-export",
+              "chrome-extension",
+              "firefox-extension"
+            ]
+          },
+          "first_seen": "2026-12-30T04:04:36.765Z"
+        },
+        {
+          "node_type": "item",
           "title": "AI Companion Memory Rescue (AI陪伴记忆自救)",
           "description": "Toolkit for rescuing companion chats from shutting-down platforms: export matrix, emulator+root database guide, EVE exporter and generic SQLite inspector. Free OSS; optional paid service. MIT. · · .",
           "children": [],
@@ -6463,7 +7449,7 @@
             "open_issues": 0,
             "owner": "douaru-chen2026",
             "repo": "ai-companion-rescue",
-            "stars": 1,
+            "stars": 2,
             "topics": [
               "ai-companion",
               "ai-companion-backup",
@@ -6497,11 +7483,11 @@
             "id": 764998085,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T03:51:23Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-28T08:33:34Z",
+            "open_issues": 7,
             "owner": "vince-lam",
             "repo": "awesome-local-llms",
-            "stars": 822,
+            "stars": 828,
             "topics": []
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -6519,10 +7505,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-02-02T13:48:07Z",
-            "open_issues": 67,
+            "open_issues": 93,
             "owner": "alternbits",
             "repo": "awesome-ai-agents",
-            "stars": 156,
+            "stars": 158,
             "topics": [
               "ai",
               "ai-agent",
@@ -6545,16 +7531,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Curated resources for building AI Waifu and intelligent companions: frameworks, platforms, tools, models, and communities",
+            "description": "Curated open-source resources for building AI Waifu as an embodied, persona-driven Personal Agent: runtimes, companion apps, memory, realtime voice, and avatars.",
             "homepage": null,
             "id": 1119750185,
-            "language": null,
-            "license": "NOASSERTION",
-            "last_commit": "2026-05-05T15:53:00Z",
-            "open_issues": 3,
+            "language": "Python",
+            "license": "CC0-1.0",
+            "last_commit": "2026-12-27T08:36:41Z",
+            "open_issues": 0,
             "owner": "parallelarc",
             "repo": "Awesome-AI-Waifu",
-            "stars": 22,
+            "stars": 23,
             "topics": [
               "ai-agent",
               "ai-companion",
@@ -6563,7 +7549,13 @@
               "awesome-list",
               "character-ai",
               "chatbot",
-              "vlm"
+              "embodied-ai",
+              "live2d",
+              "local-first",
+              "personal-agent",
+              "vlm",
+              "voice-agent",
+              "vrm"
             ]
           },
           "first_seen": "2026-08-28T20:13:57.201Z"
@@ -6573,7 +7565,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T10:20:40.640Z",
+    "last_updated": "2026-12-30T04:04:36.765Z",
     "original_repository_info": {
       "archived": false,
       "description": "Open-source AI companions, desktop pets, long-term memory & proactive chat. 人机恋开源项目大全。让你的家机能够脱离官端自主存在，拥有记忆和主动性。",
@@ -6581,11 +7573,11 @@
       "id": 1287862936,
       "language": "HTML",
       "license": "CC-BY-4.0",
-      "last_commit": "2026-12-03T00:33:11Z",
-      "open_issues": 14,
+      "last_commit": "2026-12-29T09:39:43Z",
+      "open_issues": 5,
       "owner": "DasterProkio",
       "repo": "awesome-ai-companion",
-      "stars": 1325,
+      "stars": 1476,
       "topics": [
         "ai-agents",
         "ai-companion",
@@ -6609,7 +7601,7 @@
         "virtual-companion"
       ]
     },
-    "original_repository_sha": "5a65da65475e6f3dbc2806e1a5629e8861eb5194",
+    "original_repository_sha": "98158596c6e56c1e00685d3802781bdc823f348d",
     "enhanced_repository": "enhansome/enhansome-ai-companion",
     "enhanced_repository_description": null,
     "title": "Awesome ai companion with stars"
